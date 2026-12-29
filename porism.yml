@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: galilei-dialogues-concerning-two-1914
+scan: {provider: internet-archive, provider_id: "dialoguesconcern00galiuoft", sha256: aa505592518249579b88878757c8419a5ebed3fdc18a86ab8baacfecb098b564}

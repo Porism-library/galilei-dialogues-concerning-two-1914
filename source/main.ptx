@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Galileo Galilei, Dialogues Concerning Two New Sciences, New York, Macmillan, 1914. -->
+<!-- Catalog record: books/galilei-dialogues-concerning-two-1914.yml.  Scan: internet-archive dialoguesconcern00galiuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-galilei-dialogues-concerning-two-1914">
+        <title>Dialogues Concerning Two New Sciences</title>
+        <subtitle>Translated by Henry Crew and Alfonso de Salvio; introduction by Antonio Favaro</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Translators' preface, printed pages v-vii -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- Original: Introduction, printed pages ix-xiii -->
+            <xi:include href="entries/introduction.ptx"/>
+            <!-- Original: Facsimile of the title page of the Leyden edition of 1638, printed pages xv -->
+            <xi:include href="entries/facsimile-title-page.ptx"/>
+            <!-- Original: To the most illustrious lord Count of Noailles, printed pages xvii-xviii -->
+            <xi:include href="entries/dedication.ptx"/>
+            <!-- Original: The publisher to the reader, printed pages xix-xxi -->
+            <xi:include href="entries/publisher-to-reader.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. First Day, printed pages 1-108 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Second Day, printed pages 109-152 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Third Day, printed pages 153-243 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Fourth Day, printed pages 244-294 -->
+        <xi:include href="entries/ch4.ptx"/>
+
+        <backmatter>
+            <!-- Original: V. Appendix, printed pages 295 -->
+            <xi:include href="entries/appendix.ptx"/>
+            <!-- Original: Index, printed pages 297-300 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>

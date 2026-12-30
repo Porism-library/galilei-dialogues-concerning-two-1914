@@ -1,0 +1,117 @@
+entry: ch3
+decisions:
+  - pdf_page: 187
+    pdf_pages: [187, 190, 211, 214, 217, 219, 273]
+    where: "all seven footnotes"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "PreTeXt numbers footnotes itself; the printed marks (* and †) are a typographic device, and neither conventions.md nor the standing rules ask for a comment recording them"
+  - pdf_page: 188
+    pdf_pages: [187, 188, 194]
+    where: "headings of sections 3.1-3.3"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the headings are transcribed as printed; PreTeXt's section numbers are not a transcription error, no rule asks for an 'Original:' comment on them, and notes.md already records that the printed headings are unnumbered"
+  - pdf_page: 211
+    where: "Corollary I of Prop. II, National Edition mark before 'in double time'"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '[212['
+    corrected: '[212]'
+    prints: '"[212["'
+    means: '"[212]"'
+    reason: 'The National Edition marks are closed with a right bracket everywhere else.'
+    note: "the page clearly prints an opening bracket in place of the closing one (listed in notes.md); the old 'As printed' comment is replaced by the CORRECTED marker"
+  - pdf_page: 214
+    where: "Salviati's speech after the first Scholium"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "the page reads 'for the better establishment' ('the' at the line end); 'the' restored"
+  - pdf_page: 219
+    where: "footnote to Viviani's theorem, closing letters"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'Q. D. E.'
+    corrected: 'Q. E. D.'
+    prints: '"Q. D. E."'
+    means: '"Q. E. D."'
+    note: "the zoom shows 'Q. D. E.' clearly, a transposition of the usual 'Q. E. D.' (listed in notes.md); the marker stands after the footnote; the comment about the missing full stop after the first formula is kept, as missing punctuation is not a slip"
+  - pdf_page: 224
+    where: "end of the proof that CA is to DA as BE is to DF (Prop. VI)"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'DF. E. D.'
+    corrected: 'DF. Q. E. D.'
+    prints: '"E. D."'
+    means: '"Q. E. D."'
+    note: "the page prints only 'E. D.' flush right, the Q missing; every other proof closes with 'Q. E. D.'"
+  - pdf_page: 230
+    where: "Theorem IX, Proposition IX, first line of the proof: 'the horizontal line X'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints 'line X' and the file has it. Not a certain slip: the proof calls the line both 'LX' and 'XL', so no single correction is forced, and naming the line by its end point X does not change the sense. Kept as printed, with no note"
+  - pdf_page: 241
+    where: "Problem V, Proposition XVIII, proof: 'it follows that AE, or EC, will represent'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["F", "E"]
+    note: "the page clearly prints AE (the mean proportional between DA and AB named just before); the transcription had AF"
+  - pdf_page: 243
+    where: "Problem VII, Proposition XX, last sentence of the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'traversed, from rest at A'
+    corrected: 'traversed, from rest at C'
+    prints: '"from rest at A"'
+    means: '"from rest at C"'
+    reason: 'The motion begins at C: CD is laid off from the beginning of motion and EB is traversed after falling from C, while A lies between E and B in Fig. 77.'
+    note: "the page clearly prints 'A'; in Fig. 77 the order is C, D, E, A, B, and the whole proof measures both times from rest at C, so only C works and nothing else changes"
+  - pdf_page: 264
+    where: "end of the proof before Problem XIII, Proposition XXXIV"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'AC. E. F.'
+    corrected: 'AC. Q. E. F.'
+    prints: '"E. F."'
+    means: '"Q. E. F."'
+    note: "the page prints only 'E. F.' flush right, the Q missing; the problems close with 'Q. E. F.'"
+  - pdf_page: 272
+    where: "Theorem XXII, Proposition XXXVI, proof: 'Lay off PR such that CD:DO = time PS . time PR'"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\text{time}\,\mathrm{PS}\,.\,\text{time}\,\mathrm{PR}'
+    corrected: '\text{time}\,\mathrm{PS}\,:\,\text{time}\,\mathrm{PR}'
+    prints: '$\text{time}\,\mathrm{PS}\,.\,\text{time}\,\mathrm{PR}$'
+    means: '$\text{time}\,\mathrm{PS}\,:\,\text{time}\,\mathrm{PR}$'
+    reason: 'The relation is a proportion, restated later in the proof as $\mathrm{SP:PR=CD:DO}$.'
+    note: "the close zoom at 300 dpi shows a single baseline dot, no upper dot; the later 'SP:PR=CD:DO' forces the colon"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Of the six findings, two are fixed (AF for AE on PDF 241 and a dropped 'the' on PDF 214). Three are rejected: two ask for comments the conventions do not require, and on PDF 230 the 'line X' slip is not certain. The reviewer's 'from rest at A' on PDF 243, and five slips from notes.md ([212[, Q. D. E., E. D., E. F., and a full stop for a ratio colon on PDF 272), are marked for correction as misprints."

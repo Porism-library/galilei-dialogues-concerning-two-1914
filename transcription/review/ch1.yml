@@ -1,0 +1,54 @@
+entry: ch1
+decisions:
+  - pdf_page: 48
+    pdf_pages: [48, 49]
+    where: "p. 14 'carrying a hook at the end K'; p. 15 'hang on the hook K'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints 'hook' both times, and Fig. 4 shows the hook at K; not OCR damage"
+  - pdf_page: 53
+    where: "p. 19, 'so to speak, multipled almost without limit'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'multipled'
+    corrected: 'multiplied'
+    prints: '"multipled"'
+    means: '"multiplied"'
+    note: "the page clearly prints 'multipled'; a dropped letter in 'multiplied'"
+  - pdf_page: 88
+    where: "p. 54, 'it follows, ex œquali in proportione perturbata'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'ex œquali in proportione perturbata'
+    corrected: 'ex æquali in proportione perturbata'
+    prints: '"ex œquali"'
+    means: '"ex æquali"'
+    note: "the 300-dpi zoom shows the œ ligature (closed o-bowl); 'œquali' is no Latin word, the Euclidean term is 'ex aequali', so œ is a sort confused with æ"
+  - pdf_page: 113
+    where: "p. 79, 'but his second bottle must be filled with water'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'but his'
+    corrected: 'but this'
+    prints: '"his"'
+    means: '"this"'
+    note: "the page prints 'his'; no person is in view, the sentence refers back to 'This second flask', so a dropped t"
+  - pdf_page: 128
+    where: "p. 94, 'whether an opponent might not make bold to deny'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints 'make bold', the idiom; not 'hold'"
+summary: "Of the five findings, the two OCR flags from the checks (hook, bold) match the page and are rejected. The three slips the reviewer reported (multipled, ex œquali, his) are clear on zooms and marked CORRECTED 1–3 for the correction step, with their 'As printed' comments removed. All twelve proposed book-wide rules are sound and were added to conventions.md; the ligature example in rule 7 was left out because it is a misprint."

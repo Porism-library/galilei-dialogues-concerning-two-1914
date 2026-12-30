@@ -863,7 +863,7 @@
                 <row><cell>22</cell><cell>2020</cell><cell>12376</cell><cell>67</cell><cell>11779</cell><cell>2122</cell></row>
                 <row><cell>23</cell><cell>2123</cell><cell>11778</cell><cell>68</cell><cell>12375</cell><cell>2020</cell></row>
                 <row><cell>24</cell><cell>2226</cell><cell>11230</cell><cell>69</cell><cell>13025</cell><cell>1919</cell></row>
-                <row><cell>25</cell><cell>2332</cell><cell>10722</cell><cell>70</cell><cell>13237</cell><cell>1819</cell></row>
+                <row><cell>25</cell><cell>2332</cell><cell>10722</cell><cell>70</cell><cell>13737<tn>The original prints <q>13237</q>, an apparent misprint. The altitude is half the tangent of the elevation, <m>5000 \tan 70^\circ \approx 13737</m>.</tn></cell><cell>1819</cell></row>
                 <row><cell>26</cell><cell>2439</cell><cell>10253</cell><cell>71</cell><cell>14521</cell><cell>1721</cell></row>
                 <row><cell>27</cell><cell>2547</cell><cell>9814</cell><cell>72</cell><cell>15388</cell><cell>1624</cell></row>
                 <row><cell>28</cell><cell>2658</cell><cell>9404</cell><cell>73</cell><cell>16354</cell><cell>1528</cell></row>
@@ -876,7 +876,7 @@
                 <row><cell>35</cell><cell>3501</cell><cell>7141</cell><cell>80</cell><cell>28356</cell><cell>881</cell></row>
                 <row><cell>36</cell><cell>3633</cell><cell>6882</cell><cell>81</cell><cell>31569</cell><cell>792</cell></row>
                 <row><cell>37</cell><cell>3768</cell><cell>6635</cell><cell>82</cell><cell>35577</cell><cell>702</cell></row>
-                <row><cell>38</cell><cell>3906</cell><cell>6395</cell><cell>83</cell><cell>40222</cell><cell>613</cell></row>
+                <row><cell>38</cell><cell>3906</cell><cell>6395</cell><cell>83</cell><cell>40722<tn>The original prints <q>40222</q>, an apparent misprint. The altitude is half the tangent of the elevation, <m>5000 \tan 83^\circ \approx 40722</m>.</tn></cell><cell>613</cell></row>
                 <!-- page 288 (PDF 322): the column headings are repeated here; the first row again has degree signs. -->
                 <row><cell><m>39^\circ</m></cell><cell>4049</cell><cell>6174</cell><cell><m>84^\circ</m></cell><cell>47572</cell><cell>525</cell></row>
                 <row><cell>40</cell><cell>4196</cell><cell>5959</cell><cell>85</cell><cell>57150</cell><cell>437</cell></row>

@@ -61,7 +61,8 @@ decisions:
     where: "Table of altitudes and sublimities for constant amplitude 10000, row 70°, altitude"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '<cell>13237</cell>'
     corrected: '<cell>13737</cell>'
@@ -74,7 +75,8 @@ decisions:
     where: "Table of altitudes and sublimities for constant amplitude 10000, row 83°, altitude"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '<cell>40222</cell>'
     corrected: '<cell>40722</cell>'

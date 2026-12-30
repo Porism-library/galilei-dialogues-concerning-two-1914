@@ -1,0 +1,16 @@
+entry: ch2
+decisions:
+  - pdf_page: 177
+    where: "Proof that the parabolic solid is equally strong, line under Fig. 35: \"Then since in the parabola FBA\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The zoom shows \"the parabola FBA\" clearly, and the transcription matches. It is not a certain slip. The curve has vertex B, axis BA and passes through F, so \"FBA\" names the parabola by its axis and a point on it, which makes sense. FNB is not the only possible reading, the meaning does not change, and the text stays as printed with no note."
+  - pdf_page: 186
+    where: "Last problem (tube and cylinder): \"V:RS=RS:IL\" ... \"as the cube of IL is to the cube of RS, that is, as the length IL is to length V\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "Possible mathematical error: the full-size photograph (zooms p186-proportion-photo2, p186-cube-photo) shows sharp, undamaged type: \"V:RS=RS:IL\" with V and RS before the two-bar equals sign and RS and IL after it, and \"as the cube of IL is to the cube of RS, that is, as the length IL is to length V\". So what is printed is certain, and the transcription matches it. The photograph does not settle the question, because the question is about the mathematics, not the print. Only the mathematics says something is wrong. From that definition V = RS²/IL, so IL:V = IL²:RS², not the IL³:RS³ the next sentence claims. The cube ratio would need V to be the fourth term of a continued proportion IL, RS, X, V. There is more than one way to correct it (the definition of V or the claim), and the error is probably Galileo's or the translators', not the printer's, so it is not a correctable slip. A mathematician should decide whether readers get a note. The text is left as printed."
+summary: "There were two low-confidence findings, both about possible slips in the original. The zooms show the transcription is faithful in both places. \"parabola FBA\" (PDF 177) is rejected as a sensible naming, not a certain slip. The V proportion on PDF 186 is left as printed and raised as a possible mathematical error for a mathematician. The 400-dpi photograph of PDF 186 confirms the proportion and the cube sentence exactly as transcribed. The entry file is unchanged."

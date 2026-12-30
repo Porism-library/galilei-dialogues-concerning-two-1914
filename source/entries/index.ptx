@@ -1,7 +1,333 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
-    <p>
-        Not yet transcribed (printed pages 297-300).
+    <!-- The original sets the index in two columns under a decorative headpiece (PDF 331)
+         and ends with a tailpiece (PDF 334); the ornaments are not transcribed.
+         Each alphabetical group, separated by space in the original, is one list; each
+         printed entry is one item, in the printed order. A rule standing for a repeated
+         heading is written as an em dash (two rules as two dashes).
+         The page numbers are the original book's pages (roman numerals: the front matter),
+         kept as printed text; see the notes. -->
+    <!-- page 297 (PDF 331) -->
+    <p xml:id="index-a">
+        <ul marker="">
+            <li><foreign xml:lang="it">Accelerandosi</foreign> = displace, 252</li>
+            <li>Accelerated motion, 160</li>
+            <li><mdash/> <mdash/> reduced to uniform motion, 173</li>
+            <li>Acceleration, definition of uniform, 169</li>
+            <li>Acceleration of gravity measured, 178</li>
+            <li><foreign xml:lang="it">Accelerazione</foreign>, used in the sense of speed, 167</li>
+            <li>Achilles and the Tortoise, problem of, 164</li>
+            <li>Acoustics, 95</li>
+            <li>Adhesion of plates, 11, 12</li>
+            <li>Aggiunti, x</li>
+            <li>Air, resistance of, to projectiles, 252, 256</li>
+            <li>Altitude of parabola, determination of, 285</li>
+            <li>Amplitude of parabola defined, 260, 273</li>
+            <li><mdash/> tables of, 284</li>
+            <li>Apollonius, 242, 245, 246</li>
+            <li><mdash/> theorem of, 38, 44</li>
+            <li>Aproino, Paolo, ix</li>
+            <li>Arcetri, xi, xviii</li>
+            <li>Archimedes, v, 41, 110, 144, 147, 242, 251</li>
+            <li>Archimedes' principle, 81</li>
+            <li>Ariosto, quotation from, 131</li>
+            <li>Aristotle, 12, 13, 20, 26, 49, 64, 76, 77, 80, 95, 110, 125, 135, 291</li>
+            <li>Aristotle's idea of falling bodies, 61</li>
+            <li>Arrighetti, x</li>
+            <li>Atmospheric pressure, 17</li>
+            <li>Augmented Fourth, 104</li>
+            <li>Axioms of uniform motion, 154</li>
+        </ul>
+    </p>
+    <p xml:id="index-b">
+        <ul marker="">
+            <li>Beam carrying a constant load which moves from one end to the other, 140</li>
+            <li>Beam carrying a constant load in a fixed position, 140 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Beams, similar, relative strength of, 124</li>
+            <li><mdash/>, strength of, 115</li>
+            <li><mdash/>, variation of strength with diameter, 119</li>
+            <li><mdash/>, variation of strength with length, 123</li>
+            <li>Bending strength, 119</li>
+            <li>Bernoulli, James, 149</li>
+            <li><mdash/>, John, 183</li>
+            <li>Bones, proportion of, 131</li>
+            <li><mdash/>, of birds, 150, 239</li>
+            <li>Brachistochrone, 225, 239</li>
+        </ul>
+    </p>
+    <p xml:id="index-c">
+        <ul marker="">
+            <li><foreign xml:lang="it">Canne</foreign> = fathom</li>
+            <li>Capillarity, effect seen in shortening of rope, 20</li>
+            <li><mdash/> as seen in drops on cabbage leaves, 70</li>
+            <li>Catenary, 149, 290</li>
+            <li>Cause, speed considered as a, 255</li>
+            <li>Causes, search after, futile, 166</li>
+            <li>Cavalieri, 41</li>
+            <li>Chords of circles, times of descent along, 188 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Cicero, xix</li>
+            <li>Cohesion of solids, 11 <foreign xml:lang="la">et sq.</foreign>, 18</li>
+            <li>Comandino, Federigo, 294</li>
+            <li>Compass, Galileo's military, 149</li>
+            <li>Composition of motions, 244, 257, 267</li>
+            <li>Continuity, mathematical, 24 <foreign xml:lang="la">et sq.</foreign></li>
+            <!-- page 298 (PDF 332) -->
+            <li>Continuous quantities, 31, 34<ndash/>36</li>
+            <li>Contraction, theory of, 51</li>
+            <li>Cylinders, relative strength of similar, 124</li>
+        </ul>
+    </p>
+    <p xml:id="index-d">
+        <ul marker="">
+            <li>Definition of uniformly accelerated motion, 161</li>
+            <li>Definition of uniform motion, 154</li>
+            <li>Definitions, mathematical, 28</li>
+            <li>Density, see Specific Gravity</li>
+            <li>Diapason, 99</li>
+            <li>Diapente, 99</li>
+            <li>Diminished Fifth, 104</li>
+            <li>Diodati, Elia, ix, xii</li>
+        </ul>
+    </p>
+    <p xml:id="index-e">
+        <ul marker="">
+            <li><foreign xml:lang="it">Energia</foreign>, 269, 271, 290</li>
+            <li>Elzevir, Louis, xi</li>
+            <li>Elzevirs, The, xviii</li>
+            <li>Errors in parabolic trajectories, 251 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Euclid, 242, 243, 246, 248, 283</li>
+            <li>Expansion, theory of, 51</li>
+        </ul>
+    </p>
+    <p xml:id="index-f">
+        <ul marker="">
+            <li>Falling bodies, Aristotle's notion of, 61, 64<ndash/>68</li>
+            <li><mdash/> <mdash/>, laws of, 265</li>
+            <li><mdash/> <mdash/>, sphere as locus of, 192, 193</li>
+            <li>Feather and coin result predicted, 72</li>
+            <li>Fifth, a musical interval, 100</li>
+            <li>Fire escape, devised by kinsman of Galileo, 10</li>
+            <li>Force, synonyms for, 114, 267, 269, 271, 286, 291, 293</li>
+            <li><foreign xml:lang="it">Forza</foreign>, in the sense of mechanical advantage, 124</li>
+            <li><mdash/>, in the sense of momentum, 267, 269, 271, 286</li>
+            <li><foreign xml:lang="it">Frequenza</foreign> = frequency of pendulum, 97</li>
+        </ul>
+    </p>
+    <p xml:id="index-g">
+        <ul marker="">
+            <li>Geometry compared with Logic, 137</li>
+            <li>Gilding, thickness of, 53 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Gravity, centers of, 294, 295</li>
+            <li><mdash/>, experimental determination of, 178</li>
+            <li>Guevara (di) Giovani, 20, 126</li>
+        </ul>
+    </p>
+    <p xml:id="index-h">
+        <ul marker="">
+            <li>Hammer blow, problem of, 271</li>
+            <li>Heath, T. L., v, 145</li>
+            <li>Huygens, v</li>
+        </ul>
+    </p>
+    <!-- The original sets "Impenetrability of matter" directly under "Huygens, v", and the
+         space that separates the groups after it (PDF 332); it is put with the I group here. -->
+    <p xml:id="index-i">
+        <ul marker="">
+            <li>Impenetrability of matter, 49, 51, 61</li>
+            <li>Impulsive forces, 293</li>
+            <li>Inclined plane, principle of, 184 <foreign xml:lang="la">et sq.</foreign></li>
+            <li><mdash/> <mdash/>, used to <q>dilute</q> gravity, 178</li>
+            <li>Inclined planes of equal height, speed acquired on, 169, 184</li>
+            <li>Indivisibility, 30, 36</li>
+            <li>Infinity, 26, 30, 31, 37, 39</li>
+            <li>Isochronism of the simple pendulum, 97</li>
+            <li><mdash/> of pendulums of different materials, 85</li>
+            <li>Isoperimetric problems, 58</li>
+        </ul>
+    </p>
+    <p xml:id="index-j">
+        <ul marker="">
+            <li>Jealousy of investigators, 83</li>
+        </ul>
+    </p>
+    <p xml:id="index-l">
+        <ul marker="">
+            <li>Law of lever, 112</li>
+            <li>Law of motion, Newton's first, 244</li>
+            <li><mdash/> Newton's second, 250</li>
+            <li>Law of simple pendulum, 96</li>
+            <li>Laws of air resistance, 253</li>
+            <li>Laws of falling bodies, 174 <foreign xml:lang="la">et sq.</foreign>, 265</li>
+            <li>Lever, law of, 112</li>
+            <li>Levity of air, 77, 78</li>
+            <li>Lift pump, theory of, 16</li>
+            <li>Light, speed of, 42</li>
+            <li>Limiting speed of bodies <foreign xml:lang="la">in vacuo</foreign>, 72</li>
+            <li>Lincei, Academy of the, xx</li>
+            <li>Loaded beams, 140</li>
+            <li>Logic and geometry compared, 137</li>
+        </ul>
+    </p>
+    <!-- page 299 (PDF 333) -->
+    <p xml:id="index-m">
+        <ul marker="">
+            <li>Marsili, x</li>
+            <li>Mathematical definitions, 28</li>
+            <li>Mathematics, rôle of in physics, 276</li>
+            <li>Maximum range of a projectile, 275</li>
+            <li>Media, effect of, on speed of falling bodies, 76</li>
+            <li>Medici, Antonio de', x</li>
+            <li><mdash/>, Prince Mattia de', xi</li>
+            <li>Mersenne, M, v.<!-- As printed: "M, v." (comma after the initial, full stop after the page); probably "M., v" was meant. --></li>
+            <li>Micanzio, xi</li>
+            <li>Minimum momentum theorem, 273</li>
+            <li>Mirrors, spherical, 41</li>
+            <li><foreign xml:lang="it">Mole</foreign> = volume, 80, 82</li>
+            <li>Moment, used in sense of <em>importance</em>, 65</li>
+            <li><foreign xml:lang="it">Momento</foreign> = force, 183</li>
+            <li><foreign xml:lang="it">Momento</foreign> in the sense of magnitude, 124</li>
+            <li>Momentum, 258, 259, 263, 266; 269, 270<!-- The mark after 266 is a comma with a dot above it, close against the 6: read as a semicolon. --></li>
+            <li><mdash/>, measure of, 264</li>
+            <li>Monochord, 99</li>
+            <li>Motion, axioms of uniform, 154</li>
+            <li><mdash/>, natural, 153</li>
+            <li><mdash/> of falling bodies, 160</li>
+            <li><mdash/> of projectiles, 244</li>
+            <li><mdash/> supernatural, 255</li>
+            <li><mdash/> uniform, laws of, 154</li>
+            <li>Monte, G. del, ix, 294</li>
+            <li>Motte, v</li>
+            <li>Music, 95</li>
+        </ul>
+    </p>
+    <p xml:id="index-n">
+        <ul marker="">
+            <li>Naturally accelerated motion, 160</li>
+            <li><q>Natural</q> Motion, 153</li>
+            <li>Newton, v</li>
+            <li>Newton's First Law of Motion, 215, 216, 244</li>
+            <li><mdash/> Second Law of Motion, 250, 257, 263</li>
+            <li>Noailles, Count of, xii, xvii</li>
+        </ul>
+    </p>
+    <p xml:id="index-o">
+        <ul marker="">
+            <li>Octave, ratio involved in, 99</li>
+            <li>Orbits of planets, 261</li>
+        </ul>
+    </p>
+    <p xml:id="index-p">
+        <ul marker="">
+            <li>Padua, ix, x, xii, 182</li>
+            <li>Parabola, description of, 148, 246, 258</li>
+            <li><mdash/>, quadrature of, 147</li>
+            <li><mdash/>, to find the sublimity of a given, 272</li>
+            <li>Parallelogram of velocities, 257</li>
+            <li>Pendulum motion, law of air resistance to, 254</li>
+            <li>Pendulums of lead and cork, 84</li>
+            <li>Pendulums, time of descent, 95</li>
+            <li>Pendulum with string striking against nail, 170</li>
+            <li><foreign xml:lang="it">Periodo</foreign> = period of pendulum, 97</li>
+            <li>Peripatetics, 48, 61</li>
+            <li><foreign xml:lang="it">Peso</foreign> = specific gravity, 69, 72</li>
+            <li>Pieroni, G., xi</li>
+            <li>Planetary orbits, 261</li>
+            <li>Plato, 90, 137, 261</li>
+            <li>Point blank firing, 289</li>
+            <li>Potenza, meaning of <q>in potenza,</q> 257, 266</li>
+            <li>Principle of virtual work, 183</li>
+            <li>Problem of Achilles and the Tortoise, 164</li>
+            <li><mdash/> of stretched rope, 290</li>
+            <li>Projectile, speed of, 279</li>
+            <li>Projectiles, motion of, 244</li>
+            <li>Pythagorean problem in music, 95, 103</li>
+        </ul>
+    </p>
+    <p xml:id="index-q">
+        <ul marker="">
+            <li>Quadrature of parabola, 147, 251</li>
+            <li>Quickest descent, 225, 239</li>
+        </ul>
+    </p>
+    <p xml:id="index-r">
+        <ul marker="">
+            <li>Range, maximum, 275</li>
+            <li>Range, minimum momentum required for a given, 273</li>
+            <li>Range tables, 256, 284</li>
+            <li>Resistance of air proportional to speed, 74</li>
+            <li><mdash/> of air to projectiles, 252</li>
+            <li>Resonance of a bell, 98</li>
+            <li><mdash/> of pendulum, 97</li>
+            <li><mdash/> of strings, 99</li>
+            <!-- page 300 (PDF 334) -->
+            <li>Resultant, 257, 258, 267</li>
+            <li>Ripples, produced by sounding a goblet, 99</li>
+            <li>Rope-making, theory of, 8 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Ropes, shortening due to moisture, 20</li>
+            <li><mdash/>, stretched, problem of, 290</li>
+        </ul>
+    </p>
+    <p xml:id="index-s">
+        <ul marker="">
+            <li>Sack, proper design of, 56</li>
+            <li>Sacrobosco (John Holywood) 57</li>
+            <li>Salusbury, Thomas, v</li>
+            <li>Sarpi, Fra Paolo, ix, x</li>
+            <li>Second minute, as a unit of time, 264, 265</li>
+            <li>Siena, x</li>
+            <li>Space, described in uniformly accelerated motion, 173 <foreign xml:lang="la">et sq.</foreign></li>
+            <li>Spear as unit of length, 265</li>
+            <li>Specific gravity, balls adjusted to equal that of water, 69</li>
+            <li>Specific gravity of air, 78 <foreign xml:lang="la">et sq.</foreign></li>
+            <li><mdash/> of aquatic animals, 132</li>
+            <li>Speed of projectile, 279</li>
+            <li><mdash/>, standard of, 260, 265</li>
+            <li><mdash/>, terminal, 91</li>
+            <li><mdash/>, uniform, definition of, 154</li>
+            <li>Statics, fundamental principle of, 110</li>
+            <li>Steelyard, 291</li>
+            <li>Strength of materials, 109</li>
+            <li>Strings, laws of vibrating, 100</li>
+            <li><q>Sublimity</q> defined, 260</li>
+            <li><mdash/> of any parabola, to find, 272</li>
+            <li>Subsidence of small particles, 87</li>
+        </ul>
+    </p>
+    <p xml:id="index-t">
+        <ul marker="">
+            <li>Tangent, used in two senses, 282</li>
+            <li>Terminal speed, 91, 256, 260</li>
+            <li>Theorem of Apollonius, 38, 44</li>
+            <li><foreign xml:lang="it">Tritono</foreign>, 104</li>
+            <li>Tubes, bending strength of, 150</li>
+        </ul>
+    </p>
+    <p xml:id="index-u">
+        <ul marker="">
+            <li>Ubaldi, ix</li>
+            <li>Uniform acceleration, definition of, 169</li>
+            <li>Uniform motion, laws of, 154</li>
+        </ul>
+    </p>
+    <p xml:id="index-v">
+        <ul marker="">
+            <li>Valerio, Luca, 30, 148, 294</li>
+            <li>Velocities, parallelogram of, 257</li>
+            <li>Velocity, standard of, 260</li>
+            <li><mdash/>, uniform, definition of, 154</li>
+            <li><mdash/>, virtual, 291</li>
+            <li>Venice, xi</li>
+            <li><foreign xml:lang="it">Vigore</foreign> = force, 291</li>
+            <li>Vinta, Belisario, x</li>
+            <li>Virtual work, principle of, 291</li>
+            <li>Viviani, Vincenzio, ix, 180</li>
+        </ul>
+    </p>
+    <p xml:id="index-w">
+        <ul marker="">
+            <li>Weighing <foreign xml:lang="la">in vacuo</foreign>, 81<ndash/>83</li>
+            <li>Weston, Thomas, vi</li>
+        </ul>
     </p>
 </appendix>

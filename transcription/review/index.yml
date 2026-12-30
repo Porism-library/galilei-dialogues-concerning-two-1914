@@ -1,0 +1,9 @@
+entry: index
+decisions:
+  - pdf_page: 332
+    where: "page 298, right column: 'Impenetrability of matter, 49, 51, 61'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The page does set the entry directly under 'Huygens, v', with the group space after it. Every word and number of the entry is transcribed as printed, and the entries stay in the printed order (Huygens, Impenetrability, Impulsive). Only the white space between the alphabetical groups is misplaced. That is layout, not text, so the entry is kept in the I group, and the existing comment records how the page sets it."
+summary: "I checked the one finding (Impenetrability set in the H group, PDF 332) on the page image. I rejected it because the entry's text and order match the page and only the spacing between groups differs, which a comment records. The source file is unchanged."

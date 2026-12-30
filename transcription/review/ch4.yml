@@ -1,0 +1,106 @@
+entry: ch4
+decisions:
+  - pdf_page: 299
+    where: "Salv., paragraph 'Let us consider the speed and momentum ...': 'does not vary in proportion to the time'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: >-
+      Possible mathematical error: the page clearly prints "does not vary in proportion to the time",
+      and the transcription keeps it. The full-size photograph (zooms p299-time-photo,
+      p299-time2-photo) shows "does not vary in pro-" / "portion to the time." in sharp, undamaged
+      type; the word is "time" beyond doubt, so this is no reading question. As it stands the statement is false: in naturally accelerated
+      motion the speed does vary as the time, as the text says elsewhere (PDF 293, 300). The argument
+      (four times the height does not give four times the speed) needs "height" or "space". This is a
+      wrong word in the translation, not a typographical slip with only one possible correction, so it
+      is left as printed. A mathematician should decide whether readers get a note.
+  - pdf_page: 317
+    where: "Salv., paragraph 'This result can, I think, be obtained as follows': 'as shown in Euclid, II. 1.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Euclid, II. 1.'
+    corrected: 'Euclid, II. 5.'
+    prints: '"Euclid, II. 1."'
+    means: '"Euclid, II. 5."'
+    reason: 'The result cited, that the rectangle $bf.fa$ falls short of the square on $bd$ by the square on $df$ (with $d$ the midpoint of $ab$ and $f$ between them), is Euclid II. 5. II. 1 states something else.'
+    note: "the page clearly prints 'II. 1.'; bd = bi = half of bc = half of ab, so d bisects ab and bf.fa + df² = bd² is exactly Elements II. 5"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 318
+    where: "Table 'Altitudes of semi-parabolas described with the same initial speed' (page 284, right), row 24°"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: >-
+      Possible mathematical error: the page clearly prints 1685 for 24°. The full-size photograph
+      (zoom p318-1685b-photo) shows 1685 sharply; compared with the same column (p318-rows14-18-photo:
+      760, 1060 for the 6; 585, 855 for the 8 and 5; 1786 below) each digit has the shape of its
+      neighbours' 6, 8 and 5, and none could be a 5 or a 4 instead. What is printed is therefore
+      certain; only the mathematics says it is wrong. By the method of Proposition
+      XIII (amplitude 7431 for 24°), the altitude is 5000 − √(25,000,000 − 3715.5²) ≈ 1654, which is
+      also 10000·sin²24°. 1685 differs from 1654 in two digits, so it looks like a computing error in
+      the table rather than a single-digit misprint. It is left as printed. A mathematician should
+      decide whether readers get a note.
+  - pdf_page: 321
+    where: "Table of altitudes and sublimities for constant amplitude 10000, row 60°, altitude"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '<cell>8600</cell>'
+    corrected: '<cell>8660</cell>'
+    prints: '8600'
+    means: '8660'
+    reason: 'The altitude is half the tangent of the elevation (Proposition XIV), $5000 \tan 60^\circ \approx 8660$; the sublimity beside it, 2887, is $25{,}000{,}000/8660$.'
+    note: "zoom shows 8600 clearly; one digit off from half the tangent, which the sublimity in the same row also requires. The old 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 321
+    where: "Table of altitudes and sublimities for constant amplitude 10000, row 70°, altitude"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<cell>13237</cell>'
+    corrected: '<cell>13737</cell>'
+    prints: '13237'
+    means: '13737'
+    reason: 'The altitude is half the tangent of the elevation (Proposition XIV), $5000 \tan 70^\circ \approx 13737$; the sublimity beside it, 1819, is $25{,}000{,}000/13737$, and the sublimity for 20° is 13736.'
+    note: "zoom shows 13237 clearly; one digit off from half the tangent. The old 'As printed' comment was removed. Left as printed: PreTeXt allows no note there."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 321
+    where: "Table of altitudes and sublimities for constant amplitude 10000, row 83°, altitude"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<cell>40222</cell>'
+    corrected: '<cell>40722</cell>'
+    prints: '40222'
+    means: '40722'
+    reason: 'The altitude is half the tangent of the elevation (Proposition XIV), $5000 \tan 83^\circ \approx 40722$; the sublimity beside it, 613, is $25{,}000{,}000/40722$, and the sublimity for 7° is 40716.'
+    note: "zoom shows 40222 clearly; one digit off from half the tangent (40222 would give a sublimity of 622, not the printed 613) Left as printed: PreTeXt allows no note there."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 327
+    where: "Sagr.'s demonstration about the cord: 'Hence nf bears to fi the same ratio as that of cb to d'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'as that of <m>cb</m>'
+    corrected: 'as that of <m>ob</m>'
+    prints: '$cb$'
+    means: '$ob$'
+    reason: 'Since $ob:eb = gf:if$, $d^2 = ob \cdot be$ and $nf^2 = gf \cdot fi$, it follows that $nf:fi = ob:d$, which the next clause compares with $bo:c$; no line $cb$ occurs in the construction.'
+    note: "the page clearly prints 'cb'; the argument forces 'ob'. The old 'As printed' comment was removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: >-
+  The reviewer found no transcription errors, and none were seen on the pages checked. Of the six
+  findings, all slips in the original, four are marked for correction as misprints: Euclid II. 1 → II. 5;
+  the table altitudes 8600 → 8660, 13237 → 13737 and 40222 → 40722; and cb → ob on PDF 327. Two are left
+  as questions about possible errors by the author or translators: "in proportion to the time" on PDF 299,
+  and 1685 for 24° in the altitude table on PDF 318. The full-size photographs confirm that both are
+  printed exactly as transcribed; what remains is for a mathematician to decide.

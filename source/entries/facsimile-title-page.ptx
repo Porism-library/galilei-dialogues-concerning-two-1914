@@ -1,7 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="facsimile-title-page" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The page prints no heading of its own, and the Table of Contents (PDF 31) does not list it:
+         the title is the survey's description of the page. -->
     <title>Facsimile of the title page of the Leyden edition of 1638</title>
+    <!-- page xv (PDF 23) -->
+    <!-- A reproduction of the Italian title page of 1638. Each printed line or group of lines is a
+         paragraph of its own. Lines set in full capitals keep them; lines in capitals and small
+         capitals are written in ordinary case; the long s (ſ) is kept as printed. -->
+    <p xml:id="facsimile-title-page-title">
+        <foreign xml:lang="it">DISCORSI E DIMOSTRAZIONI MATEMATICHE,</foreign>
+    </p>
     <p>
-        Not yet transcribed (printed pages xv).
+        <em><foreign xml:lang="it">intorno à due nuoue ſcienze</foreign></em>
+    </p>
+    <p>
+        <!-- A speck above the A of "Attenenti"; not an accent. -->
+        <foreign xml:lang="it">Attenenti alla Mecanica &amp; i Movimenti Locali;</foreign>
+        <!-- "Mecanica", "Movimenti", "Locali" in capitals and small capitals; the last I of "Locali" is broken in the print. -->
+    </p>
+    <p>
+        <em><foreign xml:lang="it">del Signor</foreign></em>
+    </p>
+    <p>
+        <foreign xml:lang="it">GALILEO GALILEI LINCEO,</foreign>
+    </p>
+    <p>
+        <!-- A faint second dot after "Toſcana." is a speck. -->
+        <foreign xml:lang="it">Filoſofo e Matematico primario del Sereniſſimo Grand Duca di Toſcana.</foreign>
+    </p>
+    <p>
+        <!-- A worn mark over the u of "alcuni" is not an accent. -->
+        <em><foreign xml:lang="it">Con vna Appendice del centro di grauità d'alcuni Solidi.</foreign></em>
+    </p>
+    <!-- The printer's device of the Elzevirs, without label or caption in the print. A bare image,
+         not a figure: PreTeXt allows no figure in a preface. -->
+    <image xml:id="facsimile-title-page-device" source="facsimile-title-page-figure-1" width="40%">
+        <description><p>The printer's device of the Elzevirs: a man standing on a mound of ground beside a leafy tree, with a vine twined round its trunk, reaching towards its branches; a ribbon to the left of the trunk bears the motto NON SOLUS.</p></description>
+    </image>
+    <p>
+        <foreign xml:lang="it">IN LEIDA,</foreign>
+    </p>
+    <p>
+        <!-- The marks after "D" and "C" of the date are comma-like in the scan; read as full stops. -->
+        <foreign xml:lang="it">Appreſſo gli Elſevirii.</foreign> M. D. C. XXXVIII.
     </p>
 </preface>

@@ -9,7 +9,7 @@
     <blockquote>
         <!-- "accéléra-/trices" is hyphenated at the line end; joined. -->
         <p>
-            <q><foreign xml:lang="fr">La Dynamique est la science des forces accélératrices or retardatrices, et des mouvemens variés qu'elles doivent produire. Cette science est due entièrement aux modernes, et Galilée est celui qui en a jeté les premiers fondemens.</foreign></q>
+            <q><foreign xml:lang="fr">La Dynamique est la science des forces accélératrices ou retardatrices, et des mouvemens variés qu'elles doivent produire. Cette science est due entièrement aux modernes, et Galilée est celui qui en a jeté les premiers fondemens.</foreign></q><fn xml:id="preface-corrected-1">The original prints <q>or</q>, an apparent typo.</fn>
         </p>
         <attribution>Lagrange <pubtitle>Mec. Anal.</pubtitle> I. 221.</attribution>
     </blockquote>

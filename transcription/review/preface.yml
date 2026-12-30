@@ -4,7 +4,8 @@ decisions:
     where: "Epigraph (Lagrange), line 2"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'accélératrices or'
     corrected: 'accélératrices ou'

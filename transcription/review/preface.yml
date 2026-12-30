@@ -1,0 +1,14 @@
+entry: preface
+decisions:
+  - pdf_page: 13
+    where: "Epigraph (Lagrange), line 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'accélératrices or'
+    corrected: 'accélératrices ou'
+    prints: '"or"'
+    means: '"ou"'
+    note: "the 300 dpi zoom clearly shows \"or\" in the French quotation; only the conjunction \"ou\" makes sense (\"forces accélératrices ou retardatrices\", as Lagrange wrote). Marked with CORRECTED 1 after the word; the old as-printed comment was taken out. Left as printed: PreTeXt allows no note there."
+summary: "Checked all three pages against the scan; the text matches. The single finding is a real slip of the original (\"or\" printed for French \"ou\" in the Lagrange epigraph). It is marked for correction with CORRECTED 1."

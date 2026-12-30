@@ -8,7 +8,6 @@
     <!-- PreTeXt allows no epigraph in a preface, so it is a blockquote with its attribution, set after the title. -->
     <blockquote>
         <!-- "accéléra-/trices" is hyphenated at the line end; joined. -->
-        <!-- As printed: "or retardatrices"; the French should be "ou retardatrices" (the page clearly prints "or"). -->
         <p>
             <q><foreign xml:lang="fr">La Dynamique est la science des forces accélératrices or retardatrices, et des mouvemens variés qu'elles doivent produire. Cette science est due entièrement aux modernes, et Galilée est celui qui en a jeté les premiers fondemens.</foreign></q>
         </p>

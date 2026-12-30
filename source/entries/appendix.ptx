@@ -2,7 +2,12 @@
 <!-- Original: V. Appendix -->
 <appendix xml:id="appendix" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Appendix</title>
+    <!-- page 295 (PDF 329); no page number is printed on this page. A decorative headpiece above the heading and a tailpiece below "[Finis]" are ornaments and are not transcribed. -->
     <p>
-        Not yet transcribed (printed pages 295).
+        Containing some theorems, and their proofs, dealing with centers of gravity of solid bodies, written by the same Author at an earlier date.<fn>Following the example of the National Edition, this <em>Appendix</em> which covers 18 pages of the Leyden Edition of 1638 is here omitted as being of minor interest. [<em>Trans.</em>]</fn>
+    </p>
+    <!-- "[Finis]" is centred, in small capitals, in the original. -->
+    <p>
+        [Finis]
     </p>
 </appendix>

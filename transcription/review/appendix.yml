@@ -1,0 +1,10 @@
+entry: appendix
+decisions:
+  - pdf_page: 329
+    where: "footnote on \"an earlier date.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does print the footnote with an asterisk. PreTeXt numbers its footnotes and can't print a chosen mark. No entry in the book records its printed marks in a comment, and conventions.md asks for none, so the fn stays as it is."
+summary: "The one finding is rejected: the asterisk footnote mark is real, but PreTeXt sets its own marks and the book never records them. The transcription matches the page, and nothing in the original needs correcting."

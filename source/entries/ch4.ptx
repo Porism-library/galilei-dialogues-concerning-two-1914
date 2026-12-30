@@ -1,8 +1,983 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Fourth Day -->
+<!-- Speakers' names (Salv., Sagr., Simp.) are printed in small capitals; they are written in ordinary case. -->
+<!-- The National Edition's page numbers, printed in square brackets on a line of their own, are kept inline, -->
+<!-- as "[269]", at the place between the two lines of text where the page prints them. -->
+<!-- Points are named with italic lower-case letters in this Day; they are written as mathematics (<m>bd</m>). -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fourth Day</title>
-    <p>
-        Not yet transcribed (printed pages 244-294).
-    </p>
+    <!-- page 244 (PDF 278) -->
+    <introduction>
+        <!-- The first speech opens with a decorated initial S and the speaker's name in full, "SALVIATI." -->
+        <p>
+            Salviati. Once more, Simplicio is here on time; so let us without delay take up the question of motion. The text of our Author is as follows:
+        </p>
+    </introduction>
+
+    <section xml:id="ch4-motion-of-projectiles">
+        <title>The Motion of Projectiles</title>
+        <p>
+            In the preceding pages we have discussed the properties of uniform motion and of motion naturally accelerated along planes of all inclinations. I now propose to set forth those properties which belong to a body whose motion is compounded of two other motions, namely, one uniform and one naturally accelerated; these properties, well worth knowing, I propose to demonstrate in a rigid manner. This is the kind of motion seen in a moving projectile; its origin I conceive to be as follows:
+        </p>
+        <p>
+            Imagine any particle projected along a horizontal plane without friction; then we know, from what has been more fully explained in the preceding pages, that this particle will move along this same plane with a motion which is uniform and perpetual, provided the plane has no limits. But if the plane is limited and elevated, then the moving particle, which we imagine to be a heavy one, will on passing over the edge of the plane acquire, in addition to its previous uniform and perpetual motion, a downward propensity due to its own weight; so that the resulting motion which I call <term>projection</term> [<foreign xml:lang="la">projectio</foreign>], is compounded of one which is uniform and horizontal and of another which is vertical and naturally accelerated. We now proceed to
+            <!-- page 245 (PDF 279) -->
+            demonstrate some of its properties, the first of which is as follows:
+        </p>
+        <!-- The National Edition mark [269] is printed above the heading; it opens the theorem's statement. -->
+        <!-- Original: Theorem I, Proposition I -->
+        <theorem xml:id="ch4-prop-I">
+            <title>I, Proposition I</title>
+            <statement>
+                <p>
+                    [269] A projectile which is carried by a uniform horizontal motion compounded with a naturally accelerated vertical motion describes a path which is a semi-parabola.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sagr. Here, Salviati, it will be necessary to stop a little while for my sake and, I believe, also for the benefit of Simplicio; for it so happens that I have not gone very far in my study of Apollonius and am merely aware of the fact that he treats of the parabola and other conic sections, without an understanding of which I hardly think one will be able to follow the proof of other propositions depending upon them. Since even in this first beautiful theorem the author finds it necessary to prove that the path of a projectile is a parabola, and since, as I imagine, we shall have to deal with only this kind of curves, it will be absolutely necessary to have a thorough acquaintance, if not with all the properties which Apollonius has demonstrated for these figures, at least with those which are needed for the present treatment.
+        </p>
+        <p>
+            Salv. You are quite too modest, pretending ignorance of facts which not long ago you acknowledged as well known<mdash/>I mean at the time when we were discussing the strength of materials and needed to use a certain theorem of Apollonius which gave you no trouble.
+        </p>
+        <p>
+            Sagr. I may have chanced to know it or may possibly have assumed it, so long as needed, for that discussion; but now when we have to follow all these demonstrations about such curves we ought not, as they say, to swallow it whole, and thus waste time and energy.
+        </p>
+        <p>
+            Simp. Now even though Sagredo is, as I believe, well equipped for all his needs, I do not understand even the elementary terms; for although our philosophers have treated the motion of projectiles, I do not recall their having described the path of a projectile except to state in a general way that it is always a
+            <!-- page 246 (PDF 280) -->
+            curved line, unless the projection be vertically upwards. But [270] if the little Euclid which I have learned since our previous discussion does not enable me to understand the demonstrations which are to follow, then I shall be obliged to accept the theorems on faith without fully comprehending them.
+        </p>
+        <p>
+            Salv. On the contrary, I desire that you should understand them from the Author himself, who, when he allowed me to see this work of his, was good enough to prove for me two of the principal properties of the parabola because I did not happen to have at hand the books of Apollonius. These properties, which are the only ones we shall need in the present discussion, he proved in such a way that no prerequisite knowledge was required. These theorems are, indeed, given by Apollonius, but after many preceding ones, to follow which would take a long while. I wish to shorten our task by deriving the first property purely and simply from the mode of generation of the parabola and proving the second immediately from the first.
+        </p>
+        <!-- Original: Fig. 106 (PDF 280) -->
+        <figure xml:id="ch4-fig-106">
+            <caption/>
+            <image source="ch4-figure-106" width="35%">
+                <description><p>A right cone standing on a circular base drawn as an ellipse, with apex <m>l</m> at the top. The base circle has the points <m>i</m> at the left, <m>k</m> at the right and <m>b</m> at the front, with the diameter <m>ik</m> drawn and a chord from <m>b</m> through <m>d</m> to <m>c</m>. The section of the cone, the parabola, has its vertex <m>a</m> on the left side of the cone and runs down to <m>b</m> and to <m>c</m> on the base; its axis runs from <m>a</m> down to <m>d</m>, parallel to the side <m>lk</m>. A horizontal line higher in the cone, the diameter <m>geh</m> of a smaller circle, runs from <m>g</m> on the left side through <m>e</m> on the axis to <m>h</m> on the right side; the short line <m>fe</m> joins the point <m>f</m> on the parabola to <m>e</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Beginning now with the first, imagine a right cone, erected upon the circular base <m>ibkc</m> with apex at <m>l</m>. The section of this cone made by a plane drawn parallel to the side <m>lk</m> is the curve which is called a <term>parabola</term>. The base of this parabola <m>bc</m> cuts at right angles the diameter <m>ik</m> of the circle <m>ibkc</m>, and the axis <m>ad</m> is parallel to the side <m>lk</m>; now having taken any point <m>f</m> in the curve <m>bfa</m> draw the straight line <m>fe</m> parallel to <m>bd</m>; then, I say, the square of <m>bd</m> is to the square of <m>fe</m> in the same ratio as the axis <m>ad</m> is to the portion <m>ae</m>. Through the point <m>e</m> pass a plane parallel to the circle <m>ibkc</m>, producing in the cone a circular section whose diameter is the line <m>geh</m>. Since <m>bd</m> is at right angles to <m>ik</m> in the circle <m>ibk</m>, the square of <m>bd</m> is equal to the rectangle formed by <m>id</m> and <m>dk</m>; so also in the upper circle which passes through the points <m>gfh</m> the square of <m>fe</m> is equal to the rectangle formed by
+            <!-- page 247 (PDF 281) -->
+            <m>ge</m> and <m>eh</m>; hence the square of <m>bd</m> is to the square of <m>fe</m> as the rectangle <m>id.dk</m> is to the rectangle <m>ge.eh</m>. And since the line <m>ed</m> is parallel to <m>hk</m>, the line <m>eh</m>, being parallel to <m>dk</m>, is equal to it; therefore the rectangle <m>id.dk</m> is to the rectangle <m>ge.eh</m> as <m>id</m> is to [271] <m>ge</m>, that is, as <m>da</m> is to <m>ae</m>; whence also the rectangle <m>id.dk</m> is to the rectangle <m>ge.eh</m>, that is, the square of <m>bd</m> is to the square of <m>fe</m>, as the axis <m>da</m> is to the portion <m>ae</m>. Q. E. D.
+        </p>
+        <p>
+            The other proposition necessary for this discussion we demonstrate as follows. Let us draw a parabola whose axis <m>ca</m> is prolonged upwards to a point <m>d</m>; from any point <m>b</m> draw the line <m>bc</m> parallel to the base of the parabola; if now the point <m>d</m> is chosen so that <m>da = ca</m>, then, I say, the straight line drawn through the points <m>b</m> and <m>d</m> will be tangent to the parabola at <m>b</m>. For imagine, if possible, that this line cuts the parabola above or that its prolongation cuts it below, and through any point <m>g</m> in it draw the straight line <m>fge</m>. And since the square of <m>fe</m> is greater than the square of <m>ge</m>, the square of <m>fe</m> will bear a greater ratio to the square of <m>bc</m> than the square of <m>ge</m> to that of <m>bc</m>; and since, by the preceding proposition, the square of <m>fe</m> is to that of <m>bc</m> as the line <m>ea</m> is to <m>ca</m>, it follows that the line <m>ea</m> will bear to the line <m>ca</m> a greater ratio than the square of <m>ge</m> to that of <m>bc</m>, or, than the square of <m>ed</m> to that of <m>cd</m> (the sides of the triangles <m>deg</m> and <m>dcb</m> being proportional). But the line <m>ea</m> is to <m>ca</m>, or <m>da</m>, in the same ratio as four times the rectangle <m>ea.ad</m> is to four times the square of <m>ad</m>, or, what is the same, the square of <m>cd</m>, since this is four times the square of <m>ad</m>; hence four times the rectangle <m>ea.ad</m> bears to the square of <m>cd</m>
+            <!-- page 248 (PDF 282) -->
+            a greater ratio than the square of <m>ed</m> to the square of <m>cd</m>; but that would make four times the rectangle <m>ea.ad</m> greater than the square of <m>ed</m>; which is false, the fact being just the opposite, because the two portions <m>ea</m> and <m>ad</m> of the line <m>ed</m> are not equal. Therefore the line <m>db</m> touches the parabola without cutting it. Q. E. D.
+        </p>
+        <!-- Original: Fig. 107 (PDF 281) -->
+        <figure xml:id="ch4-fig-107">
+            <caption/>
+            <image source="ch4-figure-107" width="45%">
+                <description><p>A parabola opening downwards, with its vertex <m>a</m> at the top of a vertical axis that runs down through <m>c</m>, a second <m>c</m> and <m>e</m>, and is prolonged upwards above <m>a</m> to the point <m>d</m>. A horizontal line through the lower <m>c</m> meets the parabola at <m>b</m> on each side. Straight lines run down from <m>d</m> through each <m>b</m>, tangent to the parabola there. On the right a short horizontal line from the upper <m>c</m> meets the parabola at <m>f</m> and the line from <m>d</m> at <m>g</m>; at the lower left a horizontal line from <m>e</m> meets the parabola at <m>f</m> and the prolonged line from <m>d</m> at <m>g</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Simp. Your demonstration proceeds too rapidly and, it seems to me, you keep on assuming that all of Euclid's theorems are [272] as familiar and available to me as his first axioms, which is far from true. And now this fact which you spring upon us, that four times the rectangle <m>ea.ad</m> is less than the square of <m>de</m> because the two portions <m>ea</m> and <m>ad</m> of the line <m>de</m> are not equal brings me little composure of mind, but rather leaves me in suspense.
+        </p>
+        <p>
+            Salv. Indeed, all real mathematicians assume on the part of the reader perfect familiarity with at least the elements of Euclid; and here it is necessary in your case only to recall a proposition of the Second Book in which he proves that when a line is cut into equal and also into two unequal parts, the rectangle formed on the unequal parts is less than that formed on the equal (i. e., less than the square on half the line), by an amount which is the square of the difference between the equal and unequal segments. From this it is clear that the square of the whole line which is equal to four times the square of the half is greater than four times the rectangle of the unequal parts. In order to understand the following portions of this treatise it will be necessary to keep in mind the two elemental theorems from conic sections which we have just demonstrated; and these two theorems are indeed the only ones which the Author uses. We can now resume the text and see how he demonstrates his first proposition in which he shows that a body falling with a motion compounded of a uniform horizontal and a naturally accelerated [<foreign xml:lang="it">naturale descendente</foreign>] one describes a semi-parabola.
+        </p>
+        <p>
+            Let us imagine an elevated horizontal line or plane <m>ab</m> along which a body moves with uniform speed from <m>a</m> to <m>b</m>. Suppose
+            <!-- page 249 (PDF 283) -->
+            this plane to end abruptly at <m>b</m>; then at this point the body will, on account of its weight, acquire also a natural motion downwards along the perpendicular <m>bn</m>. Draw the line <m>be</m> along the plane <m>ba</m> to represent the flow, or measure, of time; divide this line into a number of segments, <m>bc</m>, <m>cd</m>, <m>de</m>, representing equal intervals of time; from the points <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m>, let fall lines which are parallel to the perpendicular <m>bn</m>. On the first of these lay off any distance <m>ci</m>, on the second a distance four times as long, <m>df</m>; on [273] the third, one nine times as long, <m>eh</m>; and so on, in proportion to the squares of <m>cb</m>, <m>db</m>, <m>eb</m>, or, we may say, in the squared ratio of these same lines. Accordingly we see that while the body moves from <m>b</m> to <m>c</m> with uniform speed, it also falls perpendicularly through the distance <m>ci</m>, and at the end of the time-interval <m>bc</m> finds itself at the point <m>i</m>. In like manner at the end of the time-interval <m>bd</m>, which is the double of <m>bc</m>, the vertical fall will be four times the first distance <m>ci</m>; for it has been shown in a previous discussion that the distance traversed by a freely falling body varies as the square of the time; in like manner the space <m>eh</m> traversed during the time <m>be</m> will be nine times <m>ci</m>; thus it is evident that the distances <m>eh</m>, <m>df</m>, <m>ci</m> will be to one another as the squares of the lines <m>be</m>, <m>bd</m>, <m>bc</m>. Now from the points <m>i</m>, <m>f</m>, <m>h</m> draw the straight lines <m>io</m>, <m>fg</m>, <m>hl</m> parallel to <m>be</m>; these lines <m>hl</m>, <m>fg</m>, <m>io</m> are equal to <m>eb</m>, <m>db</m> and <m>cb</m>, respectively; so also are the lines <m>bo</m>, <m>bg</m>, <m>bl</m> respectively equal to <m>ci</m>, <m>df</m>, and <m>eh</m>. The square of <m>hl</m> is to that of <m>fg</m> as the line <m>lb</m> is to <m>bg</m>; and the square of <m>fg</m> is to that of <m>io</m> as <m>gb</m> is to <m>bo</m>; therefore the points <m>i</m>, <m>f</m>, <m>h</m>, lie on one and the same parabola. In like manner it may be shown that, if we take equal time-intervals of any size whatever, and if we imagine the particle to be carried by a similar compound motion,
+            <!-- page 250 (PDF 284) -->
+            the positions of this particle, at the ends of these time-intervals, will lie on one and the same parabola. Q. E. D.
+        </p>
+        <!-- Original: Fig. 108 (PDF 283) -->
+        <figure xml:id="ch4-fig-108">
+            <caption/>
+            <image source="ch4-figure-108" width="67%">
+                <description><p>A horizontal line at the top, marked from right to left <m>a</m> (with an arrowhead), <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m>, at equal spacing from <m>b</m>. Vertical lines hang down from <m>b</m>, <m>c</m>, <m>d</m> and <m>e</m>, making a grid with horizontal lines through <m>o</m>, <m>g</m>, <m>l</m> and <m>n</m> on the vertical through <m>b</m>. A curve, half a parabola, starts at <m>b</m> and descends to the left through <m>i</m> on the vertical from <m>c</m>, <m>f</m> on the vertical from <m>d</m>, and <m>h</m> on the vertical from <m>e</m>, reaching below to the left edge of the grid.</p></description>
+            </image>
+        </figure>
+        <p>
+            Salv. This conclusion follows from the converse of the first of the two propositions given above. For, having drawn a parabola through the points <m>b</m> and <m>h</m>, any other two points, <m>f</m> and <m>i</m>, not falling on the parabola must lie either within or without; consequently the line <m>fg</m> is either longer or shorter than the line which terminates on the parabola. Therefore the square of <m>hl</m> will not bear to the square of <m>fg</m> the same ratio as the line <m>lb</m> to <m>bg</m>, but a greater or smaller; the fact is, however, that the square of <m>hl</m> <em>does</em> bear this same ratio to the square of <m>fg</m>. Hence the point <m>f</m> does lie on the parabola, and so do all the others.
+        </p>
+        <p>
+            Sagr. One cannot deny that the argument is new, subtle and conclusive, resting as it does upon this hypothesis, namely, that the horizontal motion remains uniform, that the vertical motion continues to be accelerated downwards in proportion to the square of the time, and that such motions and velocities as these combine without altering, disturbing, or hindering each other,<fn>A very near approach to Newton's Second Law of Motion. [<em>Trans.</em>]</fn> so that as the motion proceeds the path of the projectile does not change into a different curve: but this, in my opinion, [274] is impossible. For the axis of the parabola along which we imagine the natural motion of a falling body to take place stands perpendicular to a horizontal surface and ends at the center of the earth; and since the parabola deviates more and more from its axis no projectile can ever reach the center of the earth or, if it does, as seems necessary, then the path of the projectile must transform itself into some other curve very different from the parabola.
+        </p>
+        <p>
+            Simp. To these difficulties, I may add others. One of these is that we suppose the horizontal plane, which slopes neither up nor down, to be represented by a straight line as if each point on this line were equally distant from the center, which is not the case; for as one starts from the middle [of the line] and goes toward either end, he departs farther and farther from the center [of the earth] and is therefore constantly going uphill. Whence it follows that the motion cannot remain uniform
+            <!-- page 251 (PDF 285) -->
+            through any distance whatever, but must continually diminish. Besides, I do not see how it is possible to avoid the resistance of the medium which must destroy the uniformity of the horizontal motion and change the law of acceleration of falling bodies. These various difficulties render it highly improbable that a result derived from such unreliable hypotheses should hold true in practice.
+        </p>
+        <p>
+            Salv. All these difficulties and objections which you urge are so well founded that it is impossible to remove them; and, as for me, I am ready to admit them all, which indeed I think our Author would also do. I grant that these conclusions proved in the abstract will be different when applied in the concrete and will be fallacious to this extent, that neither will the horizontal motion be uniform nor the natural acceleration be in the ratio assumed, nor the path of the projectile a parabola, etc. But, on the other hand, I ask you not to begrudge our Author that which other eminent men have assumed even if not strictly true. The authority of Archimedes alone will satisfy everybody. In his <pubtitle>Mechanics</pubtitle><!-- Set in roman type on the page. --> and in his first quadrature of the parabola he takes for granted that the beam of a balance or steelyard is a straight line, every point of which is equidistant from the common center of all heavy bodies, and that the cords by which heavy bodies are suspended are parallel to each other.
+        </p>
+        <p>
+            Some consider this assumption permissible because, in practice, our instruments and the distances involved are so small in comparison with the enormous distance from the center of the earth that we may consider a minute of arc on a great circle as a straight line, and may regard the perpendiculars let fall from its two extremities as parallel. For if in actual practice one had to [275] consider such small quantities, it would be necessary first of all to criticise the architects who presume, by use of a plumbline, to erect high towers with parallel sides. I may add that, in all their discussions, Archimedes and the others considered themselves as located at an infinite distance from the center of the earth, in which case their assumptions were not false, and therefore their conclusions were absolutely correct. When we
+            <!-- page 252 (PDF 286) -->
+            wish to apply our proven conclusions to distances which, though finite, are very large, it is necessary for us to infer, on the basis of demonstrated truth, what correction is to be made for the fact that our distance from the center of the earth is not really infinite, but merely very great in comparison with the small dimensions of our apparatus. The largest of these will be the range of our projectiles<mdash/>and even here we need consider only the artillery<mdash/>which, however great, will never exceed four of those miles of which as many thousand separate us from the center of the earth; and since these paths terminate upon the surface of the earth only very slight changes can take place in their parabolic figure which, it is conceded, would be greatly altered if they terminated at the center of the earth.
+        </p>
+        <p>
+            As to the perturbation arising from the resistance of the medium this is more considerable and does not, on account of its manifold forms, submit to fixed laws and exact description. Thus if we consider only the resistance which the air offers to the motions studied by us, we shall see that it disturbs them all and disturbs them in an infinite variety of ways corresponding to the infinite variety in the form, weight, and velocity of the projectiles. For as to velocity, the greater this is, the greater will be the resistance offered by the air; a resistance which will be greater as the moving bodies become less dense [<foreign xml:lang="it">men gravi</foreign>]. So that although the falling body ought to be displaced [<foreign xml:lang="it">andare accelerandosi</foreign>] in proportion to the square of the duration of its motion, yet no matter how heavy the body, if it falls from a very considerable height, the resistance of the air will be such as to prevent any increase in speed and will render the motion [276] uniform; and in proportion as the moving body is less dense [<foreign xml:lang="it">men grave</foreign>] this uniformity will be so much the more quickly attained and after a shorter fall. Even horizontal motion which, if no impediment were offered, would be uniform and constant is altered by the resistance of the air and finally ceases; and here again the less dense [<foreign xml:lang="it">più leggiero</foreign>] the body the quicker the process. Of these properties [<foreign xml:lang="it">accidenti</foreign>] of weight, of velocity, and also of form [<foreign xml:lang="it">figura</foreign>], infinite in number, it is not possible to
+            <!-- page 253 (PDF 287) -->
+            give any exact description; hence, in order to handle this matter in a scientific way, it is necessary to cut loose from these difficulties; and having discovered and demonstrated the theorems, in the case of no resistance, to use them and apply them with such limitations as experience will teach. And the advantage of this method will not be small; for the material and shape of the projectile may be chosen, as dense and round as possible, so that it will encounter the least resistance in the medium. Nor will the spaces and velocities in general be so great but that we shall be easily able to correct them with precision.
+        </p>
+        <p>
+            In the case of those projectiles which we use, made of dense [<foreign xml:lang="it">grave</foreign>] material and round in shape, or of lighter material and cylindrical in shape, such as arrows, thrown from a sling or crossbow, the deviation from an exact parabolic path is quite insensible. Indeed, if you will allow me a little greater liberty, I can show you, by two experiments, that the dimensions of our apparatus are so small that these external and incidental resistances, among which that of the medium is the most considerable, are scarcely observable.
+        </p>
+        <p>
+            I now proceed to the consideration of motions through the air, since it is with these that we are now especially concerned; the resistance of the air exhibits itself in two ways: first by offering greater impedance to less dense than to very dense bodies, and secondly by offering greater resistance to a body in rapid motion than to the same body in slow motion.
+        </p>
+        <p>
+            Regarding the first of these, consider the case of two balls having the same dimensions, but one weighing ten or twelve times as much as the other; one, say, of lead, the other of oak, both allowed to fall from an elevation of 150 or 200 cubits.
+        </p>
+        <p>
+            Experiment shows that they will reach the earth with slight difference in speed, showing us that in both cases the retardation caused by the air is small; for if both balls start at the same moment and at the same elevation, and if the leaden one be slightly retarded and the wooden one greatly retarded, then the former ought to reach the earth a considerable distance in advance of the latter, since it is ten times as heavy. But this [277]
+            <!-- page 254 (PDF 288) -->
+            does not happen; indeed, the gain in distance of one over the other does not amount to the hundredth part of the entire fall. And in the case of a ball of stone weighing only a third or half as much as one of lead, the difference in their times of reaching the earth will be scarcely noticeable. Now since the speed [<foreign xml:lang="it">impeto</foreign>] acquired by a leaden ball in falling from a height of 200 cubits is so great that if the motion remained uniform the ball would, in an interval of time equal to that of the fall, traverse 400 cubits, and since this speed is so considerable in comparison with those which, by use of bows or other machines except fire arms, we are able to give to our projectiles, it follows that we may, without sensible error, regard as absolutely true those propositions which we are about to prove without considering the resistance of the medium.
+        </p>
+        <p>
+            Passing now to the second case, where we have to show that the resistance of the air for a rapidly moving body is not very much greater than for one moving slowly, ample proof is given by the following experiment. Attach to two threads of equal length<mdash/>say four or five yards<mdash/>two equal leaden balls and suspend them from the ceiling; now pull them aside from the perpendicular, the one through 80 or more degrees, the other through not more than four or five degrees; so that, when set free, the one falls, passes through the perpendicular, and describes large but slowly decreasing arcs of 160, 150, 140 degrees, etc.; the other swinging through small and also slowly diminishing arcs of 10, 8, 6, degrees, etc.
+        </p>
+        <p>
+            In the first place it must be remarked that one pendulum passes through its arcs of <m>180^\circ</m>, <m>160^\circ</m>, etc., in the same time that the other swings through its <m>10^\circ</m>, <m>8^\circ</m>, etc., from which it follows that the speed of the first ball is 16 and 18 times greater than that of the second. Accordingly, if the air offers more resistance to the high speed than to the low, the frequency of vibration in the large arcs of <m>180^\circ</m> or <m>160^\circ</m>, etc., ought to be less than in the small arcs of <m>10^\circ</m>, <m>8^\circ</m>, <m>4^\circ</m>, etc., and even less than in arcs of <m>2^\circ</m>, or <m>1^\circ</m>; but this prediction is not verified by experiment; because if two persons start to count the vibrations, the one the large, the other the small, they will discover that after counting tens and
+            <!-- page 255 (PDF 289) -->
+            even hundreds they will not differ by a single vibration, not even by a fraction of one.
+        </p>
+        <p>
+            [278] This observation justifies the two following propositions, namely, that vibrations of very large and very small amplitude all occupy the same time and that the resistance of the air does not affect motions of high speed more than those of low speed, contrary to the opinion hitherto generally entertained.
+        </p>
+        <p>
+            Sagr. On the contrary, since we cannot deny that the air hinders both of these motions, both becoming slower and finally vanishing, we have to admit that the retardation occurs in the same proportion in each case. But how? How, indeed, could the resistance offered to the one body be greater than that offered to the other except by the impartation of more momentum and speed [<foreign xml:lang="it">impeto e velocità</foreign>] to the fast body than to the slow? And if this is so the speed with which a body moves is at once the cause and measure [<foreign xml:lang="it">cagione e misura</foreign>] of the resistance which it meets. Therefore, all motions, fast or slow, are hindered and diminished in the same proportion; a result, it seems to me, of no small importance.
+        </p>
+        <p>
+            Salv. We are able, therefore, in this second case to say that the errors, neglecting those which are accidental, in the results which we are about to demonstrate are small in the case of our machines where the velocities employed are mostly very great and the distances negligible in comparison with the semi-diameter of the earth or one of its great circles.
+        </p>
+        <p>
+            Simp. I would like to hear your reason for putting the projectiles of fire arms, i. e., those using powder, in a different class from the projectiles employed in bows, slings, and crossbows, on the ground of their not being equally subject to change and resistance from the air.
+        </p>
+        <p>
+            Salv. I am led to this view by the excessive and, so to speak, supernatural violence with which such projectiles are launched; for, indeed, it appears to me that without exaggeration one might say that the speed of a ball fired either from a musket or from a piece of ordnance is supernatural. For if such a ball be allowed to fall from some great elevation its speed will, owing to the
+            <!-- page 256 (PDF 290) -->
+            resistance of the air, not go on increasing indefinitely; that which happens to bodies of small density in falling through short distances<mdash/>I mean the reduction of their motion to uniformity<mdash/>will also happen to a ball of iron or lead after it has fallen a few thousand cubits; this terminal or final speed [<foreign xml:lang="it">terminata velocità</foreign>] is the maximum which such a heavy body can naturally acquire [279] in falling through the air. This speed I estimate to be much smaller than that impressed upon the ball by the burning powder.
+        </p>
+        <p>
+            An appropriate experiment will serve to demonstrate this fact. From a height of one hundred or more cubits fire a gun [<foreign xml:lang="it">archibuso</foreign>] loaded with a lead bullet, vertically downwards upon a stone pavement; with the same gun shoot against a similar stone from a distance of one or two cubits, and observe which of the two balls is the more flattened. Now if the ball which has come from the greater elevation is found to be the less flattened of the two, this will show that the air has hindered and diminished the speed initially imparted to the bullet by the powder, and that the air will not permit a bullet to acquire so great a speed, no matter from what height it falls; for if the speed impressed upon the ball by the fire does not exceed that acquired by it in falling freely [<foreign xml:lang="it">naturalmente</foreign>] then its downward blow ought to be greater rather than less.
+        </p>
+        <p>
+            This experiment I have not performed, but I am of the opinion that a musket-ball or cannon-shot, falling from a height as great as you please, will not deliver so strong a blow as it would if fired into a wall only a few cubits distant, i. e., at such a short range that the splitting or rending of the air will not be sufficient to rob the shot of that excess of supernatural violence given it by the powder.
+        </p>
+        <p>
+            The enormous momentum [<foreign xml:lang="it">impeto</foreign>] of these violent shots may cause some deformation of the trajectory, making the beginning of the parabola flatter and less curved than the end; but, so far as our Author is concerned, this is a matter of small consequence in practical operations, the main one of which is the preparation of a table of ranges for shots of high elevation, giving the distance
+            <!-- page 257 (PDF 291) -->
+            attained by the ball as a function of the angle of elevation; and since shots of this kind are fired from mortars [<foreign xml:lang="it">mortari</foreign>] using small charges and imparting no supernatural momentum [<foreign xml:lang="it">impeto sopranaturale</foreign>] they follow their prescribed paths very exactly.
+        </p>
+        <p>
+            But now let us proceed with the discussion in which the Author invites us to the study and investigation of the motion of a body [<foreign xml:lang="it">impeto del mobile</foreign>] when that motion is compounded of two others; and first the case in which the two are uniform, the one horizontal, the other vertical.
+        </p>
+        <!-- The National Edition mark [280] is printed above the heading; it opens the theorem's statement. -->
+        <!-- Original: Theorem II, Proposition II -->
+        <theorem xml:id="ch4-prop-II">
+            <title>II, Proposition II</title>
+            <statement>
+                <p>
+                    [280] When the motion of a body is the resultant of two uniform motions, one horizontal, the other perpendicular, the square of the resultant momentum is equal to the sum of the squares of the two component momenta.<fn>In the original this theorem reads as follows: <q><foreign xml:lang="la">Si aliquod mobile duplici motu æquabili moveatur, nempe orizontali et perpendiculari, impetus seu momentum lationis ex utroque motu compositæ erit potentia æqualis ambobus momentis priorum motuum.</foreign></q> For the justification of this translation of the word <q><foreign xml:lang="la">potentia</foreign></q> and of the use of the adjective <q>resultant</q> see <xref ref="ch4-potentia" text="custom">p. 266</xref> below. [<em>Trans.</em>]</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let us imagine any body urged by two uniform motions and let <m>ab</m> represent the vertical displacement, while <m>bc</m> represents the displacement which, in the same interval of time, takes place in a horizontal direction. If then the distances <m>ab</m> and <m>bc</m> are traversed, during the same time-interval, with uniform motions the corresponding momenta will be to each other as the distances <m>ab</m> and <m>bc</m> are to each other; but the body which is urged by these two motions describes the diagonal <m>ac</m>; its momentum is proportional to <m>ac</m>. Also the square of <m>ac</m> is equal to the sum of the squares of <m>ab</m> and <m>bc</m>. Hence the square of the resultant momentum is equal to the sum of the squares of the two momenta <m>ab</m> and <m>bc</m>. Q. E. D.
+        </p>
+        <!-- Original: Fig. 109 (PDF 291) -->
+        <figure xml:id="ch4-fig-109">
+            <caption/>
+            <image source="ch4-figure-109" width="33%">
+                <description><p>A right triangle: a short vertical side <m>ab</m> at the right, with <m>a</m> at the top and <m>b</m> at the bottom, a long horizontal side <m>bc</m> running left to <m>c</m>, and the diagonal <m>ac</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Simp. At this point there is just one slight difficulty which needs to be cleared up; for it seems to me that the conclusion
+            <!-- page 258 (PDF 292) -->
+            just reached contradicts a previous proposition<fn>See <xref ref="ch3-assumption-equal-heights" text="custom">p. 169</xref> above. [<em>Trans.</em>]</fn> in which it is claimed that the speed [<foreign xml:lang="it">impeto</foreign>] of a body coming from <m>a</m> to <m>b</m> is equal to that in coming from <m>a</m> to <m>c</m>; while now you conclude that the speed [<foreign xml:lang="it">impeto</foreign>] at <m>c</m> is greater than that at <m>b</m>.
+        </p>
+        <p>
+            Salv. Both propositions, Simplicio, are true, yet there is a great difference between them. Here we are speaking of a body urged by a single motion which is the resultant of two uniform motions, while there we were speaking of two bodies each urged with naturally accelerated motions, one along the vertical <m>ab</m> the other along the inclined plane <m>ac</m>. Besides the time-intervals were there not supposed to be equal, that along the incline <m>ac</m> being greater than that along the vertical <m>ab</m>; but the motions of which we now speak, those along <m>ab</m>, <m>bc</m>, <m>ac</m>, are uniform and simultaneous.
+        </p>
+        <p>
+            Simp. Pardon me; I am satisfied; pray go on.
+        </p>
+        <p>
+            [281] Salv. Our Author next undertakes to explain what happens when a body is urged by a motion compounded of one which is horizontal and uniform and of another which is vertical but naturally accelerated; from these two components results the path of a projectile, which is a parabola. The problem is to determine the speed [<foreign xml:lang="it">impeto</foreign>] of the projectile at each point. With this purpose in view our Author sets forth as follows the manner, or rather the method, of measuring such speed [<foreign xml:lang="it">impeto</foreign>] along the path which is taken by a heavy body starting from rest and falling with a naturally accelerated motion.
+        </p>
+        <!-- Original: Theorem III, Proposition III. The heading is followed at once by the argument, in the full measure; no enunciation is printed. -->
+        <theorem xml:id="ch4-prop-III">
+            <title>III, Proposition III</title>
+            <statement>
+                <p>
+                    Let the motion take place along the line <m>ab</m>, starting from rest at <m>a</m>, and in this line choose any point <m>c</m>. Let <m>ac</m> represent the time, or the measure of the time, required for the body to fall through the space <m>ac</m>; let <m>ac</m> also represent the velocity [<foreign xml:lang="la">impetus seu momentum</foreign>] at <m>c</m> acquired by a fall through the distance <m>ac</m>. In the line <m>ab</m> select any other point <m>b</m>. The problem now is to determine the velocity at <m>b</m> acquired by a body in falling through the distance <m>ab</m> and to express this in terms of the velocity at <m>c</m>, the measure of which is the length <m>ac</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Take
+            <!-- page 259 (PDF 293) -->
+            <m>as</m> as a mean proportional between <m>ac</m> and <m>ab</m>. We shall prove that the velocity at <m>b</m> is to that at <m>c</m> as the length <m>as</m> is to the length <m>ac</m>. Draw the horizontal line <m>cd</m>, having twice the length of <m>ac</m>, and <m>be</m>, having twice the length of <m>ba</m>. It then follows, from the preceding theorems, that a body falling through the distance <m>ac</m>, and turned so as to move along the horizontal <m>cd</m> with a uniform speed equal to that acquired on reaching <m>c</m> [282] will traverse the distance <m>cd</m> in the same interval of time as that required to fall with accelerated motion from <m>a</m> to <m>c</m>. Likewise <m>be</m> will be traversed in the same time as <m>ba</m>. But the time of descent through <m>ab</m> is <m>as</m>; hence the horizontal distance <m>be</m> is also traversed in the time <m>as</m>. Take a point <m>l</m> such that the time <m>as</m> is to the time <m>ac</m> as <m>be</m> is to <m>bl</m>; since the motion along <m>be</m> is uniform, the distance <m>bl</m>, if traversed with the speed [<foreign xml:lang="la">momentum celeritatis</foreign>] acquired at <m>b</m>, will occupy the time <m>ac</m>; but in this same time-interval, <m>ac</m>, the distance <m>cd</m> is traversed with the speed acquired in <m>c</m>. Now two speeds are to each other as the distances traversed in equal intervals of time. Hence the speed at <m>c</m> is to the speed at <m>b</m> as <m>cd</m> is to <m>bl</m>. But since <m>dc</m> is to <m>be</m> as their halves, namely, as <m>ca</m> is to <m>ba</m>, and since <m>be</m> is to <m>bl</m> as <m>ba</m> is to <m>sa</m>; it follows that <m>dc</m> is to <m>bl</m> as <m>ca</m> is to <m>sa</m>. In other words, the speed at <m>c</m> is to that at <m>b</m> as <m>ca</m> is to <m>sa</m>, that is, as the time of fall through <m>ab</m>.
+        </p>
+        <!-- Original: Fig. 110 (PDF 293) -->
+        <figure xml:id="ch4-fig-110">
+            <caption/>
+            <image source="ch4-figure-110" width="51%">
+                <description><p>A vertical line at the right, marked from the top <m>a</m>, <m>c</m>, <m>s</m>, <m>b</m>. From <m>c</m> a short horizontal line runs left to <m>d</m>; from <m>b</m> a longer horizontal line runs left through <m>l</m> to <m>e</m>, ending in an arrowhead.</p></description>
+            </image>
+        </figure>
+        <p>
+            The method of measuring the speed of a body along the direction of its fall is thus clear; the speed is assumed to increase directly as the time.
+        </p>
+        <p>
+            But before we proceed further, since this discussion is to deal with the motion compounded of a uniform horizontal one and one accelerated vertically downwards<mdash/>the path of a projectile, namely, a parabola<mdash/>it is necessary that we define some common standard by which we may estimate the velocity, or momentum [<foreign xml:lang="la">velocitatem, impetum seu momentum</foreign>] of both
+            <!-- page 260 (PDF 294) -->
+            motions; and since from the innumerable uniform velocities one only, and that not selected at random, is to be compounded with a velocity acquired by naturally accelerated motion, I can think of no simpler way of selecting and measuring this than to assume another of the same kind.<fn>Galileo here proposes to employ as a standard of velocity the terminal speed of a body falling freely from a given height. [<em>Trans.</em>]</fn> For the sake of clearness, draw the vertical line <m>ac</m> to meet the horizontal line <m>bc</m>. <m>Ac</m> is the <term>height</term> and <m>bc</m> the <term>amplitude</term> of the semi-parabola <m>ab</m>, which is the resultant of the two motions, one that of a body falling [283] from rest at <m>a</m>, through the distance <m>ac</m>, with naturally accelerated motion, the other a uniform motion along the horizontal <m>ad</m>. The speed acquired at <m>c</m> by a fall through the distance <m>ac</m> is determined by the height <m>ac</m>; for the speed of a body falling from the same elevation is always one and the same; but along the horizontal one may give a body an infinite number of uniform speeds. However, in order that I may select one out of this multitude and separate it from the rest in a perfectly definite manner, I will extend the height <m>ca</m> upwards to <m>e</m> just as far as is necessary and will call this distance <m>ae</m> the <q><term>sublimity</term>.</q> Imagine a body to fall from rest at <m>e</m>; it is clear that we may make its terminal speed at <m>a</m> the same as that with which the same body travels along the horizontal line <m>ad</m>; this speed will be such that, in the time of descent along <m>ea</m>, it will describe a horizontal distance twice the length of <m>ea</m>. This preliminary remark seems necessary.
+        </p>
+        <!-- Original: Fig. 111 (PDF 294) -->
+        <figure xml:id="ch4-fig-111">
+            <caption/>
+            <image source="ch4-figure-111" width="29%">
+                <description><p>A vertical line at the right, marked from the top <m>e</m>, <m>a</m>, <m>c</m>. From <m>a</m> a horizontal line runs left to <m>d</m>; from <m>c</m> a horizontal line runs left to <m>b</m>. A curve, half a parabola, descends from <m>a</m> to <m>b</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            The reader is reminded that above I have called the horizontal line <m>cb</m> the <q>amplitude</q> of the semi-parabola <m>ab</m>; the axis <m>ac</m> of this parabola, I have called its <q><term>altitude</term></q>; but the line <m>ea</m> the fall along which determines the horizontal speed I have called the <q>sublimity.</q> These matters having been explained, I proceed with the demonstration.
+        </p>
+        <p>
+            <!-- page 261 (PDF 295) -->
+            Sagr. Allow me, please, to interrupt in order that I may point out the beautiful agreement between this thought of the Author and the views of Plato concerning the origin of the various uniform speeds with which the heavenly bodies revolve. The latter chanced upon the idea that a body could not pass from rest to any given speed and maintain it uniformly except by passing through all the degrees of speed intermediate between the given speed and rest. Plato thought that God, after having created the heavenly bodies, assigned them the proper and uniform speeds with which they were forever to revolve; and that He made them start from rest and move over definite distances under a natural and rectilinear acceleration such as governs the motion of terrestrial bodies. He added that once these bodies had gained their proper and permanent speed, their rectilinear motion was converted into a circular one, the only [284] motion capable of maintaining uniformity, a motion in which the body revolves without either receding from or approaching its desired goal. This conception is truly worthy of Plato; and it is to be all the more highly prized since its underlying principles remained hidden until discovered by our Author who removed from them the mask and poetical dress and set forth the idea in correct historical perspective. In view of the fact that astronomical science furnishes us such complete information concerning the size of the planetary orbits, the distances of these bodies from their centers of revolution, and their velocities, I cannot help thinking that our Author (to whom this idea of Plato was not unknown) had some curiosity to discover whether or not a definite <q>sublimity</q> might be assigned to each planet, such that, if it were to start from rest at this particular height and to fall with naturally accelerated motion along a straight line, and were later to change the speed thus acquired into uniform motion, the size of its orbit and its period of revolution would be those actually observed.
+        </p>
+        <p>
+            Salv. I think I remember his having told me that he once made the computation and found a satisfactory correspondence with observation. But he did not wish to speak of it, lest in
+            <!-- page 262 (PDF 296) -->
+            view of the odium which his many new discoveries had already brought upon him, this might be adding fuel to the fire. But if any one desires such information he can obtain it for himself from the theory set forth in the present treatment.
+        </p>
+        <p>
+            We now proceed with the matter in hand, which is to prove:
+        </p>
+        <!-- Original: Problem I, Proposition IV -->
+        <problem xml:id="ch4-prop-IV">
+            <title>I, Proposition IV</title>
+            <statement>
+                <p>
+                    To determine the momentum of a projectile at each particular point in its given parabolic path.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let <m>bec</m> be the semi-parabola whose amplitude is <m>cd</m> and whose height is <m>db</m>, which latter extended upwards cuts the tangent of the parabola <m>ca</m> in <m>a</m>. Through the vertex draw the horizontal line <m>bi</m> parallel to <m>cd</m>. Now if the amplitude <m>cd</m> is equal to the entire height <m>da</m>, then <m>bi</m> will be equal to <m>ba</m> and also to <m>bd</m>; and if we take <m>ab</m> as the measure of the time required for fall through the distance <m>ab</m> and also of the momentum acquired at <m>b</m> in consequence of its fall from rest at <m>a</m>, then if<!-- The page shows a speck like a full stop after "if". --> we turn into a horizontal direction the momentum acquired by fall through <m>ab</m> [<foreign xml:lang="la">impetum ab</foreign>] the space traversed in the same interval of time will be represented by <m>dc</m> which is twice <m>bi</m>. But a body which falls from rest at <m>b</m> along the line <m>bd</m> will during the same time-interval fall through the height of the parabola [285] <m>bd</m>. Hence a body falling from rest at <m>a</m>, turned into a horizontal direction with the speed <m>ab</m> will traverse a space equal to <m>dc</m>. Now if one superposes upon this motion a fall along <m>bd</m>, traversing the height <m>bd</m> while the parabola <m>bc</m> is described, then the momentum of the body at the terminal point <m>c</m> is the resultant of a uniform horizontal momentum, whose value is represented by <m>ab</m>, and of another momentum acquired by fall from <m>b</m> to the terminal point <m>d</m> or <m>c</m>; these two momenta are equal. If, therefore, we take <m>ab</m> to be the measure of one of these momenta, say, the uniform horizontal one, then <m>bi</m>, which is equal to <m>bd</m>, will represent the momentum acquired at <m>d</m> or <m>c</m>; and <m>ia</m> will represent the resultant of these two momenta, that is, the total momentum with which the projectile, travelling along the parabola, strikes at <m>c</m>.
+        </p>
+        <p>
+            <!-- page 263 (PDF 297) -->
+            With this in mind let us take any point on the parabola, say <m>e</m>, and determine the momentum with which the projectile passes that point. Draw the horizontal <m>ef</m> and take <m>bg</m> a mean proportional between <m>bd</m> and <m>bf</m>. Now since <m>ab</m>, or <m>bd</m>, is assumed to be the measure of the time and of the momentum [<foreign xml:lang="la">momentum velocitatis</foreign>] acquired by falling from rest at <m>b</m> through the distance <m>bd</m>, it follows that <m>bg</m> will measure the time and also the momentum [<foreign xml:lang="la">impetus</foreign>] acquired at <m>f</m> by fall from <m>b</m>. If therefore we lay off <m>bo</m>, equal to <m>bg</m>, the diagonal line joining <m>a</m> and <m>o</m> will represent the momentum at the point <m>e</m>; because the length <m>ab</m> has been assumed to represent the momentum at <m>b</m> which, after diversion into a horizontal direction, remains constant; and because <m>bo</m> measures the momentum at <m>f</m> or <m>e</m>, acquired by fall, from rest at <m>b</m>, through the height <m>bf</m>. But the square of <m>ao</m> equals the sum of the squares of <m>ab</m> and <m>bo</m>. Hence the theorem sought.
+        </p>
+        <!-- Original: Fig. 112 (PDF 297) -->
+        <figure xml:id="ch4-fig-112">
+            <caption/>
+            <image source="ch4-figure-112" width="45%">
+                <description><p>A vertical line at the right, marked from the top <m>a</m>, <m>b</m>, <m>f</m>, <m>g</m>, <m>d</m>. Horizontal lines run left from <m>b</m> through <m>o</m> to <m>i</m>, from <m>f</m> to <m>e</m>, and from <m>d</m> to <m>c</m>. A curve, half a parabola, descends from <m>b</m> through <m>e</m> to <m>c</m>. Straight lines join <m>a</m> to <m>c</m> (the tangent at <m>c</m>), <m>a</m> to <m>o</m>, and <m>a</m> towards <m>i</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Sagr. The manner in which you compound these different momenta to obtain their resultant strikes me as so novel that my mind is left in no small confusion. I do not refer to the composition of two uniform motions, even when unequal, and when one takes place along a horizontal, the other along a vertical direction; because in this case I am thoroughly convinced that the resultant is a motion whose square is equal to the sum of the squares of the two components. The confusion arises when one undertakes to compound a uniform horizontal motion with a vertical one which is naturally accelerated. I trust, therefore, we may pursue this discussion more at length.
+        </p>
+        <p>
+            [286] Simp. And I need this even more than you since I am not yet as clear in my mind as I ought to be concerning those fundamental propositions upon which the others rest. Even in the
+            <!-- page 264 (PDF 298) -->
+            case of the two uniform motions, one horizontal, the other perpendicular, I wish to understand better the manner in which you obtain the resultant from the components. Now, Salviati, you understand what we need and what we desire.
+        </p>
+        <p>
+            Salv. Your request is altogether reasonable and I will see whether my long consideration of these matters will enable me to make them clear to you. But you must excuse me if in the explanation I repeat many things already said by the Author.
+        </p>
+        <p>
+            Concerning motions and their velocities or momenta [<foreign xml:lang="it">movimenti e lor velocità o impeti</foreign>] whether uniform or naturally accelerated, one cannot speak definitely until he has established a measure for such velocities and also for time. As for time we have the already widely adopted hours, first minutes and second minutes. So for velocities, just as for intervals of time, there is need of a common standard which shall be understood and accepted by everyone, and which shall be the same for all. As has already been stated, the Author considers the velocity of a freely falling body adapted to this purpose, since this velocity increases according to the same law in all parts of the world; thus for instance the speed acquired by a leaden ball of a pound weight starting from rest and falling vertically through the height of, say, a spear's length is the same in all places; it is therefore excellently adapted for representing the momentum [<foreign xml:lang="it">impeto</foreign>] acquired in the case of natural fall.
+        </p>
+        <p>
+            It still remains for us to discover a method of measuring momentum in the case of uniform motion in such a way that all who discuss the subject will form the same conception of its size and velocity [<foreign xml:lang="it">grandezza e velocità</foreign>]. This will prevent one person from imagining it larger, another smaller, than it really is; so that in the composition of a given uniform motion with one which is accelerated different men may not obtain different values for the resultant. In order to determine and represent such a momentum and particular speed [<foreign xml:lang="it">impeto e velocità particolare</foreign>] our Author has found no better method than to use the momentum acquired by a body in naturally accelerated motion.
+        </p>
+        <p>
+            [287] The speed of a body which has in this manner acquired any
+            <!-- page 265 (PDF 299) -->
+            momentum whatever will, when converted into uniform motion, retain precisely such a speed as, during a time-interval equal to that of the fall, will carry the body through a distance equal to twice that of the fall. But since this matter is one which is fundamental in our discussion it is well that we make it perfectly clear by means of some particular example.
+        </p>
+        <p>
+            Let us consider the speed and momentum acquired by a body falling through the height, say, of a spear [<foreign xml:lang="it">picca</foreign>] as a standard which we may use in the measurement of other speeds and momenta as occasion demands; assume for instance that the time of such a fall is four seconds [<foreign xml:lang="it">minuti secondi d'ora</foreign>]; now in order to measure the speed acquired from a fall through any other height, whether greater or less, one must not conclude that these speeds bear to one another the same ratio as the heights of fall; for instance, it is not true that a fall through four times a given height confers a speed four times as great as that acquired by descent through the given height; because the speed of a naturally accelerated motion does not vary in proportion to the time. As has been shown above, the ratio of the spaces is equal to the square of the ratio of the times.
+        </p>
+        <p>
+            If, then, as is often done for the sake of brevity, we take the same limited straight line as the measure of the speed, and of the time, and also of the space traversed during that time, it follows that the duration of fall and the speed acquired by the same body in passing over any other distance, is not represented by this second distance, but by a mean proportional between the two distances. This I can better illustrate by an example. In the vertical line <m>ac</m>, lay off the portion <m>ab</m> to represent the distance traversed by a body falling freely with accelerated motion: the time of fall may be represented by any limited straight line, but for the sake of brevity, we shall represent it by the same length <m>ab</m>; this length may also be employed as a measure of the momentum and speed acquired during the motion; in short, let <m>ab</m> be a measure of the various physical quantities which enter this discussion.
+        </p>
+        <!-- Original: Fig. 113 (PDF 299) -->
+        <figure xml:id="ch4-fig-113">
+            <caption/>
+            <image source="ch4-figure-113" width="13%">
+                <description><p>A vertical line marked from the top <m>a</m>, <m>b</m>, <m>d</m>, <m>c</m>, with short ticks at <m>b</m> and <m>d</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Having agreed arbitrarily upon <m>ab</m> as a measure of these
+            <!-- page 266 (PDF 300) -->
+            three different quantities, namely, space, time, and momentum, our next task is to find the time required for fall through a [288] given vertical distance <m>ac</m>, also the momentum acquired at the terminal point <m>c</m>, both of which are to be expressed in terms of the time and momentum represented by <m>ab</m>. These two required quantities are obtained by laying off <m>ad</m>, a mean proportional between <m>ab</m> and <m>ac</m>; in other words, the time of fall from <m>a</m> to <m>c</m> is represented by <m>ad</m> on the same scale on which we agreed that the time of fall from <m>a</m> to <m>b</m> should be represented by <m>ab</m>. In like manner we may say that the momentum [<foreign xml:lang="it">impeto o grado di velocità</foreign>] acquired at <m>c</m> is related to that acquired at <m>b</m>, in the same manner that the line <m>ad</m> is related to <m>ab</m>, since the velocity varies directly as the time, a conclusion, which although employed as a postulate in <xref ref="ch4-prop-III" text="custom">Proposition III</xref>, is here amplified by the Author.
+        </p>
+        <p>
+            This point being clear and well-established we pass to the consideration of the momentum [<foreign xml:lang="it">impeto</foreign>] in the case of two compound motions, one of which is compounded of a uniform horizontal and a uniform vertical motion, while the other is compounded of a uniform horizontal and a naturally accelerated vertical motion. If both components are uniform, and one at right angles to the other, we have already seen that the square of the resultant is obtained by adding the squares of the components [<xref ref="ch4-prop-II" text="custom">p. 257</xref>] as will be clear from the following illustration.
+        </p>
+        <p xml:id="ch4-potentia">
+            Let us imagine a body to move along the vertical <m>ab</m> with a uniform momentum [<foreign xml:lang="it">impeto</foreign>] of 3, and on reaching <m>b</m> to move toward <m>c</m> with a momentum [<foreign xml:lang="it">velocità ed impeto</foreign>] of 4, so that during the same time-interval it will traverse 3 cubits along the vertical and 4 along the horizontal. But a particle which moves with the resultant velocity [<foreign xml:lang="it">velocità</foreign>] will, in the same time, traverse the diagonal <m>ac</m>, whose length is not 7 cubits<mdash/>the sum of <m>ab</m> (3) and <m>bc</m> (4)<mdash/>but 5, which is <foreign xml:lang="it">in potenza</foreign> equal to the sum of 3 and 4, that is, the squares of 3 and 4 when added make 25, which is the square of <m>ac</m>, and is equal to the sum of the squares
+            <!-- page 267 (PDF 301) -->
+            of <m>ab</m> and <m>bc</m>. Hence <m>ac</m> is represented by the side<mdash/>or we may say the root<mdash/>of a square whose area is 25, namely 5.
+        </p>
+        <!-- Original: Fig. 114 (PDF 300) -->
+        <figure xml:id="ch4-fig-114">
+            <caption/>
+            <image source="ch4-figure-114" width="29%">
+                <description><p>A right triangle: a vertical side <m>ab</m> at the right, with <m>a</m> at the top and <m>b</m> at the bottom, a horizontal side running left from <m>b</m> to <m>c</m>, and the diagonal <m>ac</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            As a fixed and certain rule for obtaining the momentum which [289] results from two uniform momenta, one vertical, the other horizontal, we have therefore the following: take the square of each, add these together, and extract the square root of the sum, which will be the momentum resulting from the two. Thus, in the above example, the body which in virtue of its vertical motion would strike the horizontal plane with a momentum [<foreign xml:lang="it">forza</foreign>] of 3, would owing to its horizontal motion alone strike at <m>c</m> with a momentum of 4; but if the body strikes with a momentum which is the resultant of these two, its blow will be that of a body moving with a momentum [<foreign xml:lang="it">velocità e forza</foreign>] of 5; and such a blow will be the same at all points of the diagonal <m>ac</m>, since its components are always the same and never increase or diminish.
+        </p>
+        <p>
+            Let us now pass to the consideration of a uniform horizontal motion compounded with the vertical motion of a freely falling body starting from rest. It is at once clear that the diagonal which represents the motion compounded of these two is not a straight line, but, as has been demonstrated, a semi-parabola, in which the momentum [<foreign xml:lang="it">impeto</foreign>] is always increasing because the speed [<foreign xml:lang="it">velocità</foreign>] of the vertical component is always increasing. Wherefore, to determine the momentum [<foreign xml:lang="it">impeto</foreign>] at any given point in the parabolic diagonal, it is necessary first to fix upon the uniform horizontal momentum [<foreign xml:lang="it">impeto</foreign>] and then, treating the body as one falling freely, to find the vertical momentum at the given point; this latter can be determined only by taking into account the duration of fall, a consideration which does not enter into the composition of two uniform motions where the velocities and momenta are always the same; but here where one of the component motions has an initial value of zero and increases its speed [<foreign xml:lang="it">velocità</foreign>] in direct proportion to the time, it follows that the time must determine the speed [<foreign xml:lang="it">velocità</foreign>] at the assigned point. It only remains to obtain the momentum resulting from these two components (as in the case of uniform motions) by placing the square of the resultant equal
+            <!-- page 268 (PDF 302) -->
+            to the sum of the squares of the two components. But here again it is better to illustrate by means of an example.
+        </p>
+        <p>
+            On the vertical <m>ac</m> lay off any portion <m>ab</m> which we shall employ as a measure of the space traversed by a body falling freely along the perpendicular, likewise as a measure of the time and also of the speed [<foreign xml:lang="it">grado di velocità</foreign>] or, we may say, of the momenta [<foreign xml:lang="it">impeti</foreign>]. It is at once clear that if the momentum of a [290] body at <m>b</m>, after having fallen from rest at <m>a</m>, be diverted along the horizontal direction <m>bd</m>, with uniform motion, its speed will be such that, during the time-interval <m>ab</m>, it will traverse a distance which is represented by the line <m>bd</m> and which is twice as great as <m>ab</m>. Now choose a point <m>c</m>, such that <m>bc</m> shall be equal to <m>ab</m>, and through <m>c</m> draw the line <m>ce</m> equal and parallel to <m>bd</m>; through the points <m>b</m> and <m>e</m> draw the parabola <m>bei</m>. And since, during the time-interval <m>ab</m>, the horizontal distance <m>bd</m> or <m>ce</m>, double the length <m>ab</m>, is traversed with the momentum <m>ab</m>, and since during an equal time-interval the vertical distance <m>bc</m> is traversed, the body acquiring at <m>c</m> a momentum represented by the same horizontal, <m>bd</m>, it follows that during the time <m>ab</m> the body will pass from <m>b</m> to <m>e</m> along the parabola <m>be</m>, and will reach <m>e</m> with a momentum compounded of two momenta each equal to <m>ab</m>. And since one of these is horizontal and the other vertical, the square of the resultant momentum is equal to the sum of the squares of these two components, i. e., equal to twice either one of them.
+        </p>
+        <!-- Original: Fig. 115 (PDF 302) -->
+        <figure xml:id="ch4-fig-115">
+            <caption/>
+            <image source="ch4-figure-115" width="53%">
+                <description><p>A vertical line at the right, marked from the top <m>a</m>, <m>b</m>, <m>c</m>, <m>g</m>, <m>o</m>. Horizontal lines run left from <m>b</m> through <m>f</m> and <m>l</m> to <m>d</m>, from <m>c</m> to <m>e</m>, and from <m>o</m> to <m>i</m>. A curve, half a parabola, descends from <m>b</m> through <m>e</m> to <m>i</m>. Straight lines run from <m>a</m> down to <m>f</m> and to <m>l</m> on the line through <m>b</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Therefore, if we lay off the distance <m>bf</m>, equal to <m>ba</m>, and draw the diagonal <m>af</m>, it follows that the momentum [<foreign xml:lang="it">impeto e percossa</foreign>] at <m>e</m> will exceed that of a body at <m>b</m> after having fallen from
+            <!-- page 269 (PDF 303) -->
+            <m>a</m>, or what is the same thing, will exceed the horizontal momentum [<foreign xml:lang="it">percossa dell'impeto</foreign>] along <m>bd</m>, in the ratio of <m>af</m> to <m>ab</m>.
+        </p>
+        <p>
+            Suppose now we choose for the height of fall a distance <m>bo</m> which is not equal to but greater than <m>ab</m>, and suppose that <m>bg</m> represents a mean proportional between <m>ba</m> and <m>bo</m>; then, still retaining <m>ba</m> as a measure of the distance fallen through, from rest at <m>a</m>, to <m>b</m>, also as a measure of the time and of the momentum which the falling body acquires at <m>b</m>, it follows that <m>bg</m> will be the measure of the time and also of the momentum which the body acquires in falling from <m>b</m> to <m>o</m>. Likewise just as the momentum <m>ab</m> during the time <m>ab</m> carried the body a distance along the horizontal equal to twice <m>ab</m>, so now, during the time-interval <m>bg</m>, the body will be carried in a horizontal direction through a distance which is greater in the ratio of <m>bg</m> to <m>ba</m>. Lay off <m>lb</m> equal to <m>bg</m> and draw the diagonal <m>al</m>, from which we have a quantity compounded of two velocities [<foreign xml:lang="it">impeti</foreign>] one horizontal, the other vertical; these determine the parabola. The horizontal and uniform velocity is that acquired at <m>b</m> in falling from <m>a</m>; the other is that acquired at <m>o</m>, or, we may say, at <m>i</m>, by a body falling through the distance <m>bo</m>, during a time measured by the line <m>bg</m>, [291] which line <m>bg</m> also represents the momentum of the body. And in like manner we may, by taking a mean proportional between the two heights, determine the momentum [<foreign xml:lang="it">impeto</foreign>] at the extreme end of the parabola where the height is less than the sublimity <m>ab</m>; this mean proportional is to be drawn along the horizontal in place of <m>bf</m>, and also another diagonal in place of <m>af</m>, which diagonal will represent the momentum at the extreme end of the parabola.
+        </p>
+        <p>
+            To what has hitherto been said concerning the momenta, blows or shocks of projectiles, we must add another very important consideration; to determine the force and energy of the shock [<foreign xml:lang="it">forza ed energia della percossa</foreign>] it is not sufficient to consider only the speed of the projectiles, but we must also take into account the nature and condition of the target which, in no small degree, determines the efficiency of the blow. First of all it is well known that the target suffers violence from the speed [<foreign xml:lang="it">velocità</foreign>]
+            <!-- page 270 (PDF 304) -->
+            of the projectile in proportion as it partly or entirely stops the motion; because if the blow falls upon an object which yields to the impulse [<foreign xml:lang="it">velocità del percuziente</foreign>] without resistance such a blow will be of no effect; likewise when one attacks his enemy with a spear and overtakes him at an instant when he is fleeing with equal speed there will be no blow but merely a harmless touch. But if the shock falls upon an object which yields only in part then the blow will not have its full effect, but the damage will be in proportion to the excess of the speed of the projectile over that of the receding body; thus, for example, if the shot reaches the target with a speed of 10 while the latter recedes with a speed of 4, the momentum and shock [<foreign xml:lang="it">impeto e percossa</foreign>] will be represented by 6. Finally the blow will be a maximum, in so far as the projectile is concerned, when the target does not recede at all but if possible completely resists and stops the motion of the projectile. I have said <em>in so far as the projectile is concerned</em> because if the target should approach the projectile the shock of collision [<foreign xml:lang="it">colpo e l'incontro</foreign>] would be greater in proportion as the sum of the two speeds is greater than that of the projectile alone.
+        </p>
+        <p>
+            Moreover it is to be observed that the amount of yielding in the target depends not only upon the quality of the material, as regards hardness, whether it be of iron, lead, wool, etc., but [292] also upon its position. If the position is such that the shot strikes it at right angles, the momentum imparted by the blow [<foreign xml:lang="it">impeto del colpo</foreign>] will be a maximum; but if the motion be oblique, that is to say slanting, the blow will be weaker; and more and more so in proportion to the obliquity; for, no matter how hard the material of the target thus situated, the entire momentum [<foreign xml:lang="it">impeto e moto</foreign>] of the shot will not be spent and stopped; the projectile will slide by and will, to some extent, continue its motion along the surface of the opposing body.
+        </p>
+        <p>
+            All that has been said above concerning the amount of momentum in the projectile at the extremity of the parabola must be understood to refer to a blow received on a line at right angles to this parabola or along the tangent to the parabola at the given
+            <!-- page 271 (PDF 305) -->
+            point; for, even though the motion has two components, one horizontal, the other vertical, neither will the momentum along the horizontal nor that upon a plane perpendicular to the horizontal be a maximum, since each of these will be received obliquely.
+        </p>
+        <p>
+            Sagr. Your having mentioned these blows and shocks recalls to my mind a problem, or rather a question, in mechanics of which no author has given a solution or said anything which diminishes my astonishment or even partly relieves my mind.
+        </p>
+        <p>
+            My difficulty and surprise consist in not being able to see whence and upon what principle is derived the energy and immense force [<foreign xml:lang="it">energia e forza immensa</foreign>] which makes its appearance in a blow; for instance we see the simple blow of a hammer, weighing not more than 8 or 10 lbs., overcoming resistances which, without a blow, would not yield to the weight of a body producing impetus by pressure alone, even though that body weighed many hundreds of pounds. I would like to discover a method of measuring the force [<foreign xml:lang="it">forza</foreign>] of such a percussion. I can hardly think it infinite, but incline rather to the view that it has its limit and can be counterbalanced and measured by other forces, such as weights, or by levers or screws or other mechanical instruments which are used to multiply forces in a manner which I satisfactorily understand.
+        </p>
+        <p>
+            Salv. You are not alone in your surprise at this effect or in obscurity as to the cause of this remarkable property. I studied this matter myself for a while in vain; but my confusion merely increased until finally meeting our Academician I received from [293] him great consolation. First he told me that he also had for a long time been groping in the dark; but later he said that, after having spent some thousands of hours in speculating and contemplating thereon, he had arrived at some notions which are far removed from our earlier ideas and which are remarkable for their novelty. And since now I know that you would gladly hear what these novel ideas are I shall not wait for you to ask but promise that, as soon as our discussion of projectiles is completed, I will explain all these fantasies, or if you please,
+            <!-- page 272 (PDF 306) -->
+            vagaries, as far as I can recall them from the words of our Academician. In the meantime we proceed with the propositions of the author.
+        </p>
+        <!-- Original: Proposition V, Problem (the problem has no number of its own) -->
+        <problem xml:id="ch4-prop-V">
+            <title>Proposition V</title>
+            <statement>
+                <p>
+                    Having given a parabola, find the point, in its axis extended upwards, from which a particle must fall in order to describe this same parabola.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let <m>ab</m> be the given parabola, <m>hb</m> its amplitude, and <m>he</m> its axis extended. The problem is to find the point <m>e</m> from which a body must fall in order that, after the momentum which it acquires at <m>a</m> has been diverted into a horizontal direction, it will describe the parabola <m>ab</m>. Draw the horizontal <m>ag</m>, parallel to <m>bh</m>, and having laid off <m>af</m> equal to <m>ah</m>, draw the straight line <m>bf</m> which will be a tangent to the parabola at <m>b</m>, and will intersect the horizontal <m>ag</m> at <m>g</m>: choose <m>e</m> such that <m>ag</m> will be a mean proportional between <m>af</m> and <m>ae</m>. Now I say that <m>e</m> is the point above sought. That is, if a body falls from rest at this point <m>e</m>, and if the momentum acquired at the point <m>a</m> be diverted into a horizontal direction, and compounded with the momentum acquired at <m>h</m> in falling from rest at <m>a</m>, then the body will describe the parabola <m>ab</m>. For if we understand <m>ea</m> to be the measure of the time of fall from <m>e</m> to <m>a</m>, and also of the momentum acquired at <m>a</m>, then <m>ag</m> (which is a mean proportional between <m>ea</m> and <m>af</m>) will represent the time and momentum of fall from <m>f</m> to <m>a</m> or, what is the same thing, from <m>a</m> to <m>h</m>; and since a body falling from <m>e</m>, during the time <m>ea</m>, will, owing to the momentum acquired at <m>a</m>, traverse at uniform speed a horizontal distance which is twice <m>ea</m>, it follows that, the body will if impelled by the same momentum, during the time-interval <m>ag</m> traverse a distance equal to twice <m>ag</m> which is the half of <m>bh</m>. This is true because,
+            <!-- page 273 (PDF 307) -->
+            in the case of uniform motion, the spaces traversed vary directly as the times. And likewise if the motion be vertical and start from rest, the body will describe the distance <m>ah</m> in the [294] time <m>ag</m>. Hence the amplitude <m>bh</m> and the altitude <m>ah</m> are traversed by a body in the same time. Therefore the parabola <m>ab</m> will be described by a body falling from the sublimity of <m>e</m>. Q. E. F.
+        </p>
+        <!-- Original: Fig. 116 (PDF 306) -->
+        <figure xml:id="ch4-fig-116">
+            <caption/>
+            <image source="ch4-figure-116" width="48%">
+                <description><p>A vertical line at the right, marked from the top <m>e</m>, <m>f</m>, <m>a</m>, <m>h</m>. From <m>a</m> a horizontal line runs left to <m>g</m>; from <m>h</m> a horizontal line runs left to <m>b</m>. A curve, half a parabola, descends from <m>a</m> to <m>b</m>, and a straight line, the tangent at <m>b</m>, runs from <m>b</m> through <m>g</m> to <m>f</m>.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Corollary (of Proposition V) -->
+        <corollary xml:id="ch4-prop-V-cor">
+            <statement>
+                <p>
+                    Hence it follows that half the base, or amplitude, of the semi-parabola (which is one-quarter of the entire amplitude) is a mean proportional between its altitude and the sublimity from which a falling body will describe this same parabola.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Proposition VI, Problem -->
+        <problem xml:id="ch4-prop-VI">
+            <title>Proposition VI</title>
+            <statement>
+                <p>
+                    Given the sublimity and the altitude of a parabola, to find its amplitude.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let the line <m>ac</m>, in which lie the given altitude <m>cb</m> and sublimity <m>ab</m>, be perpendicular to the horizontal line <m>cd</m>. The problem is to find the amplitude, along the horizontal <m>cd</m>, of the semi-parabola which is described with the sublimity <m>ba</m> and altitude <m>bc</m>. Lay off <m>cd</m> equal to twice the mean proportional between <m>cb</m> and <m>ba</m>. Then <m>cd</m> will be the amplitude sought, as is evident from the preceding proposition.
+        </p>
+        <!-- Original: Fig. 117 (PDF 307) -->
+        <figure xml:id="ch4-fig-117">
+            <caption/>
+            <image source="ch4-figure-117" width="50%">
+                <description><p>A vertical line at the right, marked from the top <m>a</m>, <m>b</m>, <m>c</m>. From <m>b</m> a short horizontal line runs left; from <m>c</m> a horizontal line runs left through <m>e</m> to <m>d</m>. A curve, half a parabola, descends from <m>b</m> to <m>d</m>.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Theorem. Proposition VII (the theorem has no number of its own) -->
+        <theorem xml:id="ch4-prop-VII">
+            <title>Proposition VII</title>
+            <statement>
+                <p>
+                    If projectiles describe semi-parabolas of the same amplitude, the momentum required to describe that one whose amplitude is double its altitude is less than that required for any other.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 274 (PDF 308) -->
+            Let <m>bd</m> be a semi-parabola whose amplitude <m>cd</m> is double its altitude <m>cb</m>; on its axis extended upwards lay off <m>ba</m> equal to its altitude <m>bc</m>. Draw the line <m>ad</m> which will be a tangent to the parabola at <m>d</m> and will cut the horizontal line <m>be</m> at the point <m>e</m>, making <m>be</m> equal to <m>bc</m> and also to <m>ba</m>. It is evident that this parabola will be described by a projectile whose uniform horizontal momentum is that which it would acquire at <m>b</m> in falling from rest at <m>a</m> and whose naturally accelerated vertical momentum is that of the body falling to <m>c</m>, from rest at <m>b</m>. From this it follows that the momentum at the terminal point <m>d</m>, compounded of these two, is represented by the diagonal <m>ae</m>, whose square is equal to the sum of the squares of the two components. Now let <m>gd</m> be any other parabola whatever having the same amplitude <m>cd</m>, but whose altitude <m>cg</m> is either greater or less than the altitude <m>bc</m>. Let <m>hd</m> be the tangent cutting the horizontal [295] through <m>g</m> at <m>k</m>. Select a point <m>l</m> such that <m>hg:gk = gk:gl</m>. Then from a preceding proposition [<xref ref="ch4-prop-V" text="custom">V</xref>], it follows that <m>gl</m> will be the
+            <!-- page 275 (PDF 309) -->
+            height from which a body must fall in order to describe the parabola <m>gd</m>.
+        </p>
+        <!-- Original: Fig. 118 (PDF 308) -->
+        <figure xml:id="ch4-fig-118">
+            <caption/>
+            <image source="ch4-figure-118" width="93%">
+                <description><p>Two diagrams side by side, each with a vertical line at the right and a horizontal base line from <m>d</m> to <m>c</m>. In the left diagram the vertical is marked from the top <m>l</m>, <m>a</m>, <m>m</m>, <m>h</m>, <m>b</m>, <m>g</m>, <m>c</m>: the altitude <m>cg</m> is less than <m>cb</m>. Horizontal lines run left from <m>b</m> to <m>e</m> and from <m>g</m> through <m>n</m> to <m>k</m>; two half-parabolas descend from <m>b</m> and from <m>g</m> to <m>d</m>, with tangents from <m>a</m> and from <m>h</m> to <m>d</m>, and a line joins <m>m</m> and <m>n</m>. In the right diagram the vertical is marked from the top <m>h</m>, <m>m</m>, <m>l</m>, <m>a</m>, <m>g</m>, <m>b</m>, <m>c</m>: the altitude <m>cg</m> is greater than <m>cb</m>. Horizontal lines run left from <m>g</m> to <m>n</m>, crossing the tangent at <m>k</m>, and from <m>b</m> to <m>e</m>; two half-parabolas descend from <m>g</m> and from <m>b</m> to <m>d</m>, with tangents from <m>h</m> and from <m>a</m> to <m>d</m>, and a line joins <m>n</m> and <m>m</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Let <m>gm</m> be a mean proportional between <m>ab</m> and <m>gl</m>; then <m>gm</m> will [<xref ref="ch4-prop-IV" text="custom">Prop. IV</xref>] represent the time and momentum acquired at <m>g</m> by a fall from <m>l</m>; for <m>ab</m> has been assumed as a measure of both time and momentum. Again let <m>gn</m> be a mean proportional between <m>bc</m> and <m>cg</m>; it will then represent the time and momentum which the body acquires at <m>c</m> in falling from <m>g</m>. If now we join <m>m</m> and <m>n</m>, this line <m>mn</m> will represent the momentum at <m>d</m> of the projectile traversing the parabola <m>dg</m>; which momentum is, I say, greater than that of the projectile travelling along the parabola <m>bd</m> whose measure was given by <m>ae</m>. For since <m>gn</m> has been taken as a mean proportional between <m>bc</m> and <m>gc</m>; and since <m>bc</m> is equal to <m>be</m> and also to <m>kg</m> (each of them being the half of <m>dc</m>) it follows that <m>cg:gn = gn:gk</m>, and as <m>cg</m> or (<m>hg</m>) is to <m>gk</m> so is <m>\overline{ng}^2</m> to <m>\overline{gk}^2</m>: but by construction <m>hg:gk = gk:gl</m>. Hence <m>\overline{ng}^2 : \overline{gk}^2 = gk:gl</m>. But <m>gk:gl = \overline{gk}^2 : \overline{gm}^2</m>, since <m>gm</m> is a mean proportional between <m>kg</m> and <m>gl</m>. Therefore the three squares <m>ng</m>, <m>kg</m>, <m>mg</m> form a continued proportion, <m>\overline{gn}^2 : \overline{gk}^2 = \overline{gk}^2 : \overline{gm}^2</m>.<!-- The page sets the full stop before the last exponent: "gm.²". --> And the sum of the two extremes which is equal to the square of <m>mn</m> is greater than twice the square of <m>gk</m>; but the square of <m>ae</m> is double the square of <m>gk</m>. Hence the square of <m>mn</m> is greater than the square of <m>ae</m> and the length <m>mn</m> is greater than the length <m>ae</m>. Q. E. D.
+        </p>
+        <!-- The National Edition mark [296] is printed above the heading; it opens the corollary's statement. -->
+        <!-- Original: Corollary (of Proposition VII) -->
+        <corollary xml:id="ch4-prop-VII-cor">
+            <statement>
+                <p>
+                    [296] Conversely it is evident that less momentum will be required to send a projectile from the terminal point <m>d</m> along the parabola <m>bd</m> than along any other parabola having an elevation greater or less than that of the parabola <m>bd</m>, for which the tangent at <m>d</m> makes an angle of <m>45^\circ</m> with the horizontal. From which it follows that if projectiles are fired from the terminal point <m>d</m>, all having the same speed, but each having a different elevation, the maximum range, i. e., amplitude of the semi-parabola or of the entire parabola, will be obtained when the elevation is <m>45^\circ</m>: the
+                    <!-- page 276 (PDF 310) -->
+                    other shots, fired at angles greater or less will have a shorter range.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Sagr. The force of rigid demonstrations such as occur only in mathematics fills me with wonder and delight. From accounts given by gunners, I was already aware of the fact that in the use of cannon and mortars, the maximum range, that is the one in which the shot goes farthest, is obtained when the elevation is <m>45^\circ</m> or, as they say, at the sixth point of the quadrant; but to understand why this happens far outweighs the mere information obtained by the testimony of others or even by repeated experiment.
+        </p>
+        <p>
+            Salv. What you say is very true. The knowledge of a single fact acquired through a discovery of its causes prepares the mind to understand and ascertain other facts without need of recourse to experiment, precisely as in the present case, where by argumentation alone the Author proves with certainty that the maximum range occurs when the elevation is <m>45^\circ</m>. He thus demonstrates what has perhaps never been observed in experience, namely, that of other shots those which exceed or fall short of <m>45^\circ</m> by equal amounts have equal ranges; so that if the balls have been fired one at an elevation of 7 points, the other at 5, they will strike the level at the same distance: the same is true if the shots are fired at 8 and at 4 points, at 9 and at 3, etc. Now let us hear the demonstration of this.
+        </p>
+        <!-- The National Edition mark [297] is printed above the heading; it opens the theorem's statement. -->
+        <!-- Original: Theorem. Proposition VIII -->
+        <theorem xml:id="ch4-prop-VIII">
+            <title>Proposition VIII</title>
+            <statement>
+                <p>
+                    [297] The amplitudes of two parabolas described by projectiles fired with the same speed, but at angles of elevation which exceed and fall short of <m>45^\circ</m> by equal amounts, are equal to each other.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In the triangle <m>mcb</m> let the horizontal side <m>bc</m> and the vertical <m>cm</m>, which form a right angle at <m>c</m>, be equal to each other; then the angle <m>mbc</m> will be a semi-right angle; let the line <m>cm</m> be prolonged to <m>d</m>, such a point that the two angles at <m>b</m>, namely <m>mbe</m> and <m>mbd</m>, one above and the other below the diagonal <m>mb</m>, shall be equal. It is now to be proved that in the case of two parabolas
+            <!-- page 277 (PDF 311) -->
+            described by two projectiles fired from <m>b</m> with the same speed, one at the angle of <m>ebc</m>, the other at the angle of <m>dbc</m>, their amplitudes will be equal. Now since the external angle <m>bmc</m> is equal to the sum of the internal angles <m>mdb</m> and <m>dbm</m> we may also equate to them the angle <m>mbc</m>; but if we replace the angle <m>dbm</m> by <m>mbe</m>, then this same angle <m>mbc</m> is equal to the two <m>mbe</m> and <m>bdc</m>: and if we subtract from each side of this equation the angle <m>mbe</m>, we have the remainder <m>bdc</m> equal to the remainder <m>ebc</m>. Hence the two triangles <m>dcb</m> and <m>bce</m> are similar. Bisect the straight lines <m>dc</m> and <m>ec</m> in the points <m>h</m> and <m>f</m>: and draw the lines <m>hi</m> and <m>fg</m> parallel to the horizontal <m>cb</m>, and choose <m>l</m> such that <m>dh:hi = ih:hl</m>. Then the triangle <m>ihl</m> will be similar to <m>ihd</m>, and also to the triangle <m>egf</m>; and since <m>ih</m> and <m>gf</m> are equal, each being half of <m>bc</m>, it follows that <m>hl</m> is equal to <m>fe</m> and also to <m>fc</m>; and if we add to each of these the common part <m>fh</m>, it will be seen that <m>ch</m> is equal to <m>fl</m>.
+        </p>
+        <!-- Original: Fig. 119 (PDF 311) -->
+        <figure xml:id="ch4-fig-119">
+            <caption/>
+            <image source="ch4-figure-119" width="30%">
+                <description><p>A vertical line at the right, marked from the top <m>d</m>, <m>l</m>, <m>m</m>, <m>h</m>, <m>e</m>, <m>f</m>, <m>c</m>, and a horizontal line from <m>c</m> left to <m>b</m>. Straight lines run from <m>b</m> up through <m>i</m> to <m>d</m>, from <m>b</m> to <m>m</m>, and from <m>b</m> through <m>g</m> to <m>e</m>; another runs from <m>i</m> to <m>l</m>. Horizontal lines run left from <m>h</m> to <m>i</m> and from <m>f</m> to <m>g</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Let us now imagine a parabola described through the points <m>h</m> and <m>b</m> whose altitude is <m>hc</m> and sublimity <m>hl</m>. Its amplitude will be <m>cb</m> which is double the length <m>hi</m> since <m>hi</m> is a mean proportional between <m>dh</m> (or <m>ch</m>) and <m>hl</m>. The line <m>db</m> is tangent to the parabola at <m>b</m>, since <m>ch</m> is equal to <m>hd</m>. If again we imagine a parabola described through the points <m>f</m> and <m>b</m>, with a sublimity <m>fl</m> and altitude <m>fc</m>, of which the mean proportional is <m>fg</m>, or one-half of <m>cb</m>, then, as before, will <m>cb</m> be the amplitude and the line <m>eb</m> a tangent at <m>b</m>; for <m>ef</m> and <m>fc</m> are equal.
+        </p>
+        <p>
+            [298] But the two angles <m>dbc</m> and <m>ebc</m>, the angles of elevation, differ by equal amounts from a <m>45^\circ</m> angle. Hence follows the proposition.
+        </p>
+        <!-- Original: Theorem. Proposition IX -->
+        <theorem xml:id="ch4-prop-IX">
+            <title>Proposition IX</title>
+            <statement>
+                <p>
+                    The amplitudes of two parabolas are equal when their altitudes and sublimities are inversely proportional.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 278 (PDF 312) -->
+            Let the altitude <m>gf</m> of the parabola <m>fh</m> bear to the altitude <m>cb</m> of the parabola <m>bd</m> the same ratio which the sublimity <m>ba</m> bears to the sublimity <m>fe</m>; then I say the amplitude <m>hg</m> is equal to the amplitude <m>dc</m>. For since the first of these quantities, <m>gf</m>, bears to the second <m>cb</m> the same ratio which the third, <m>ba</m>, bears to the fourth <m>fe</m>, it follows that the area of the rectangle <m>gf.fe</m> is equal to that of the rectangle <m>cb.ba</m>; therefore squares which are equal to these rectangles are equal to each other. But [by <xref ref="ch4-prop-VI" text="custom">Proposition VI</xref>] the square of half of <m>gh</m> is equal to the rectangle <m>gf.fe</m>; and the square of half of <m>cd</m> is equal to the rectangle <m>cb.ba</m>. Therefore these squares and their sides and the doubles of their sides are equal. But these last are the amplitudes <m>gh</m> and <m>cd</m>. Hence follows the proposition.
+        </p>
+        <!-- Original: Fig. 120 (PDF 312) -->
+        <figure xml:id="ch4-fig-120">
+            <caption/>
+            <image source="ch4-figure-120" width="63%">
+                <description><p>Two half-parabolas on one horizontal base line. At the left a vertical line rises from <m>g</m> through <m>f</m> to <m>e</m>, and a half-parabola descends from <m>f</m> to <m>h</m> at the left end of the base. At the right a vertical line rises from <m>c</m> through <m>b</m> to <m>a</m>, and a flatter half-parabola descends from <m>b</m> to <m>d</m>, just to the right of <m>g</m>.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Lemma for the following Proposition (unnumbered) -->
+        <lemma xml:id="ch4-lemma">
+            <title>For the following Proposition</title>
+            <statement>
+                <p>
+                    If a straight line be cut at any point whatever and mean proportionals between this line and each of its parts be taken, the sum of the squares of these mean proportionals is equal to the square of the entire line.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Let the line <m>ab</m> be cut at <m>c</m>. Then I say that the square of the mean proportional between <m>ab</m> and <m>ac</m> plus the square of the mean proportional between <m>ab</m> and <m>cb</m> is equal to the square of the whole line <m>ab</m>. This is evident as soon as we describe a semicircle upon the entire line <m>ab</m>, erect a perpendicular <m>cd</m> at <m>c</m>, and draw <m>da</m> and <m>db</m>. For <m>da</m> is a mean proportional between <m>ab</m> and <m>ac</m> while [299] <m>db</m> is a mean proportional between <m>ab</m> and <m>bc</m>: and since the angle <m>adb</m>, inscribed in a semicircle, is a right angle the sum of
+            <!-- page 279 (PDF 313) -->
+            the squares of the lines <m>da</m> and <m>db</m> is equal to the square of the entire line <m>ab</m>. Hence follows the proposition.
+        </p>
+        <!-- Original: Fig. 121 (PDF 312) -->
+        <figure xml:id="ch4-fig-121">
+            <caption/>
+            <image source="ch4-figure-121" width="31%">
+                <description><p>A semicircle on the diameter <m>ab</m>, with <m>a</m> at the left and <m>b</m> at the right. A perpendicular rises from <m>c</m> on the diameter to <m>d</m> on the arc, and the chords <m>da</m> and <m>db</m> are drawn.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Theorem. Proposition X -->
+        <theorem xml:id="ch4-prop-X">
+            <title>Proposition X</title>
+            <statement>
+                <p>
+                    The momentum [<foreign xml:lang="la">impetus seu momentum</foreign>] acquired by a particle at the terminal point of any semi-parabola is equal to that which it would acquire in falling through a vertical distance equal to the sum of the sublimity and the altitude of the semi-parabola.<fn>In modern mechanics this well-known theorem assumes the following form: <em>The speed of a projectile at any point is that produced by a fall from the directrix.</em> [<em>Trans.</em>]</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>ab</m> be a semi-parabola having a sublimity <m>da</m> and an altitude <m>ac</m>, the sum of which is the perpendicular <m>dc</m>. Now I say the momentum of the particle at <m>b</m> is the same as that which it would acquire in falling freely from <m>d</m> to <m>c</m>. Let us take the length of <m>dc</m> itself as a measure of time and momentum, and lay off <m>cf</m> equal to the mean proportional between <m>cd</m> and <m>da</m>; also lay off <m>ce</m> a mean proportional between <m>cd</m> and <m>ca</m>. Now <m>cf</m> is the measure of the time and of the momentum acquired by fall, from rest at <m>d</m>, through the distance <m>da</m>; while <m>ce</m> is the time and momentum of fall, from rest at <m>a</m>, through the distance <m>ca</m>; also the diagonal <m>ef</m> will represent a momentum which is the resultant of these two, and is therefore the momentum at the terminal point of the parabola, <m>b</m>.
+        </p>
+        <!-- Original: Fig. 122 (PDF 313) -->
+        <figure xml:id="ch4-fig-122">
+            <caption/>
+            <image source="ch4-figure-122" width="26%">
+                <description><p>A tall narrow figure: a vertical line at the right, marked from the top <m>d</m>, <m>e</m>, <m>a</m>, <m>c</m>, and a horizontal line from <m>c</m> left to <m>b</m>. A curve, half a parabola, descends steeply from <m>a</m> to <m>b</m>; a straight line from <m>e</m> runs down to <m>f</m>, just left of <m>b</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            And since <m>dc</m> has been cut at some point <m>a</m> and since <m>cf</m> and <m>ce</m> are mean proportionals between the whole of <m>cd</m> and its parts, <m>da</m> and <m>ac</m>, it follows, from the preceding <xref ref="ch4-lemma" text="custom">lemma</xref>, that the sum of the squares of these mean proportionals is equal to the square of the whole: but the square of <m>ef</m> is also equal to the sum of these same squares; whence it follows that the line <m>ef</m> is equal to <m>dc</m>.
+        </p>
+        <p>
+            Accordingly the momentum acquired at <m>c</m> by a particle in falling from <m>d</m> is the same as that acquired at <m>b</m> by a particle traversing the parabola <m>ab</m>. Q. E. D.
+        </p>
+        <!-- Original: Corollary (of Proposition X) -->
+        <corollary xml:id="ch4-prop-X-cor">
+            <statement>
+                <p>
+                    <!-- page 280 (PDF 314) -->
+                    Hence it follows that, in the case of all parabolas where the sum of the sublimity and altitude is a constant, the momentum at the terminal point is a constant.
+                </p>
+            </statement>
+        </corollary>
+        <!-- Original: Problem. Proposition XI -->
+        <problem xml:id="ch4-prop-XI">
+            <title>Proposition XI</title>
+            <statement>
+                <p>
+                    Given the amplitude and the speed [<foreign xml:lang="la">impetus</foreign>] at the terminal point of a semi-parabola, to find its altitude.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let the given speed be represented by the vertical line <m>ab</m>, and the amplitude by the horizontal line <m>bc</m>; it is required to find the sublimity of the semi-parabola whose terminal speed is <m>ab</m> and amplitude <m>bc</m>. From what precedes [<xref ref="ch4-prop-V-cor" text="custom">Cor. Prop. V</xref>] it is clear that half the amplitude <m>bc</m> is a mean proportional between [300] the altitude and sublimity of the parabola of which the terminal speed is equal, in accordance with the preceding proposition, to the speed acquired by a body in falling from rest at <m>a</m> through the distance <m>ab</m>. Therefore the line <m>ba</m> must be cut at a point such that the rectangle formed by its two parts will be equal to the square of half <m>bc</m>, namely <m>bd</m>. Necessarily, therefore, <m>bd</m> must not exceed the half of <m>ba</m>; for of all the rectangles formed by parts of a straight line the one of greatest area is obtained when the line is divided into two equal parts. Let <m>e</m> be the middle point of the line <m>ab</m>; and now if <m>bd</m> be equal to <m>be</m> the problem is solved; for <m>be</m> will be the altitude and <m>ea</m> the sublimity of the parabola. (Incidentally we may observe a consequence already demonstrated, namely: of all parabolas described with any given terminal speed that for which the elevation is <m>45^\circ</m> will have the maximum amplitude.)
+        </p>
+        <!-- Original: Fig. 123 (PDF 314) -->
+        <figure xml:id="ch4-fig-123">
+            <caption/>
+            <image source="ch4-figure-123" width="37%">
+                <description><p>A vertical line at the right, marked from the top <m>a</m>, <m>g</m>, <m>e</m>, <m>i</m>, <m>b</m>, and a horizontal line from <m>b</m> left through <m>d</m> to <m>c</m>. A semicircle on <m>ea</m> bulges to the left, with the point <m>f</m> on it; chords join <m>f</m> to <m>a</m> and to <m>e</m>. Two half-parabolas descend to <m>c</m>: a flat one from <m>i</m> and a steep one from <m>g</m>, passing near <m>f</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            But suppose that <m>bd</m> is less than half of <m>ba</m> which is to be
+            <!-- page 281 (PDF 315) -->
+            divided in such a way that the rectangle upon its parts may be equal to the square of <m>bd</m>. Upon <m>ea</m> as diameter describe a semicircle <m>efa</m>, in which draw the chord <m>af</m>, equal to <m>bd</m>: join <m>fe</m> and lay off the distance <m>eg</m> equal to <m>fe</m>. Then the rectangle <m>bg.ga</m> plus the square of <m>eg</m> will be equal to the square of <m>ea</m>, and hence also to the sum of the squares of <m>af</m> and <m>fe</m>. If now we subtract the equal squares of <m>fe</m> and <m>ge</m> there remains the rectangle <m>bg.ga</m> equal to the square of <m>af</m>, that is, of <m>bd</m>, a line which is a mean proportional between <m>bg</m> and <m>ga</m>; from which it is evident that the semi-parabola whose amplitude is <m>bc</m> and whose terminal speed [<foreign xml:lang="la">impetus</foreign>] is represented by <m>ba</m> has an altitude <m>bg</m> and a sublimity <m>ga</m>.
+        </p>
+        <p>
+            If however we lay off <m>bi</m> equal to <m>ga</m>, then <m>bi</m> will be the altitude of the semi-parabola <m>ic</m>, and <m>ia</m> will be its sublimity. From the preceding demonstration we are able to solve the following problem.
+        </p>
+        <!-- Original: Problem. Proposition XII -->
+        <problem xml:id="ch4-prop-XII">
+            <title>Proposition XII</title>
+            <statement>
+                <p>
+                    To compute and tabulate the amplitudes of all semi-parabolas which are described by projectiles fired with the same initial speed [<foreign xml:lang="la">impetus</foreign>].
+                </p>
+            </statement>
+        </problem>
+        <p>
+            From the foregoing it follows that, whenever the sum of the altitude and sublimity is a constant vertical height for any set of parabolas, these parabolas are described by projectiles having the same initial speed; all vertical heights thus [301] obtained are therefore included between two parallel horizontal lines. Let <m>cb</m> represent a horizontal line and <m>ab</m> a vertical line of equal length; draw the diagonal <m>ac</m>; the angle <m>acb</m> will be one of <m>45^\circ</m>; let <m>d</m> be the middle point of the vertical line <m>ab</m>. Then the semi-parabola <m>dc</m> is the one which is determined by the sublimity <m>ad</m> and the altitude <m>db</m>, while its terminal speed at <m>c</m> is that which would be acquired at <m>b</m> by a particle falling from rest at <m>a</m>. If now <m>ag</m> be drawn parallel to <m>bc</m>, the sum of the altitude and sublimity for any other semi-parabola having the same terminal speed will, in the manner explained, be equal to the distance between the parallel lines <m>ag</m> and <m>bc</m>. Moreover, since
+            <!-- page 282 (PDF 316) -->
+            it has already been shown that the amplitudes of two semi-parabolas are the same when their angles of elevation differ from <m>45^\circ</m> by like amounts, it follows that the same computation which is employed for the larger elevation will serve also for the smaller.
+        </p>
+        <p>
+            Let us also assume 10000 as the greatest amplitude for a parabola whose angle of elevation is <m>45^\circ</m>; this then will be the length of the line <m>ba</m> and the amplitude of the semi-parabola <m>bc</m>. This number, 10000, is selected because in these calculations we employ a table of tangents in which this is the value of the tangent of <m>45^\circ</m>. And now, coming down to business, draw the straight line <m>ce</m> making an acute angle <m>ecb</m> greater than <m>acb</m>: the problem now is to draw the semi-parabola to which the line <m>ec</m> is a tangent and for which the sum of the sublimity and the altitude is the distance <m>ba</m>. Take the length of the tangent<fn>The reader will observe that the word <q>tangent</q> is here used in a sense somewhat different from that of the preceding sentence. The <q>tangent <m>ec</m></q> is a line which touches the parabola at <m>c</m>; but the <q>tangent <m>eb</m></q> is the side of the right-angled triangle which lies opposite the angle <m>ecb</m>, a line whose length is proportional to the numerical value of the tangent of this angle. [<em>Trans.</em>]</fn> <m>be</m> from the table of tangents, using the angle <m>bce</m> as an argument: let <m>f</m> be the middle point of <m>be</m>; next find a third proportional to <m>bf</m> and <m>bi</m> (the half of <m>bc</m>), which is of necessity greater than <m>fa</m>.<fn>This fact is demonstrated in the <xref ref="ch4-third-proportional" text="custom">third paragraph below</xref>. [<em>Trans.</em>]</fn> Call this <m>fo</m>. We have now discovered that, for the parabola inscribed [302] in the triangle <m>ecb</m> having the tangent <m>ce</m> and the amplitude <m>cb</m>, the altitude is <m>bf</m> and the sublimity <m>fo</m>. But the total length of <m>bo</m> exceeds the distance between the parallels <m>ag</m> and <m>cb</m>, while our problem was to keep it equal to this distance: for both the parabola sought and the parabola <m>dc</m> are described
+            <!-- page 283 (PDF 317) -->
+            by projectiles fired from <m>c</m> with the same speed. Now since an infinite number of greater and smaller parabolas, similar to each other, may be described within the angle <m>bce</m> we must find another parabola which like <m>cd</m> has for the sum of its altitude and sublimity the height <m>ba</m>, equal to <m>bc</m>.
+        </p>
+        <!-- Original: Fig. 124 (PDF 316) -->
+        <figure xml:id="ch4-fig-124">
+            <caption/>
+            <image source="ch4-figure-124" width="44%">
+                <description><p>A vertical line at the right, marked from the top <m>e</m>, <m>o</m>, <m>a</m>, <m>f</m>, <m>d</m>, <m>b</m>, and a horizontal line from <m>b</m> left through <m>r</m> and <m>i</m> to <m>c</m>. A horizontal line through <m>a</m> runs left to <m>g</m>. Straight lines fan out from <m>c</m>: to <m>e</m>, to <m>o</m> and to <m>a</m>. A curve, half a parabola, rises from <m>c</m> to <m>d</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            Therefore lay off <m>cr</m> so that, <m>ob:ba = bc:cr</m>; then <m>cr</m> will be the amplitude of a semi-parabola for which <m>bce</m> is the angle of elevation and for which the sum of the altitude and sublimity is the distance between the parallels <m>ga</m> and <m>cb</m>, as desired. The process is therefore as follows: One draws the tangent of the given angle <m>bce</m>; takes half of this tangent, and adds to it the quantity, <m>fo</m>, which is a third proportional to the half of this tangent and the half of <m>bc</m>; the desired amplitude <m>cr</m> is then found from the following proportion <m>ob:ba = bc:cr</m>. For example let the angle <m>ecb</m> be one of <m>50^\circ</m>; its tangent is 11918, half of which, namely <m>bf</m>, is 5959; half of <m>bc</m> is 5000; the third proportional of these halves is 4195, which added to <m>bf</m> gives the value 10154 for <m>bo</m>. Further, as <m>ob</m> is to <m>ab</m>, that is, as 10154 is to 10000, so is <m>bc</m>, or 10000 (each being the tangent of <m>45^\circ</m>) to <m>cr</m>, which is the amplitude sought and which has the value 9848, the maximum amplitude being <m>bc</m>, or 10000. The amplitudes of the entire parabolas are double these, namely, 19696 and 20000. This is also the amplitude of a parabola whose angle of elevation is <m>40^\circ</m>, since it deviates by an equal amount from one of <m>45^\circ</m>.
+        </p>
+        <p>
+            [303] Sagr. In order to thoroughly understand this demonstration I need to be shown how the third proportional of <m>bf</m> and <m>bi</m> is, as the Author indicates, necessarily greater than <m>fa</m>.
+        </p>
+        <p xml:id="ch4-third-proportional">
+            Salv. This result can, I think, be obtained as follows. The square of the mean proportional between two lines is equal to the rectangle formed by these two lines. Therefore the square of <m>bi</m> (or of <m>bd</m> which is equal to <m>bi</m>) must be equal to the rectangle formed by <m>fb</m> and the desired third proportional. This third proportional is necessarily greater than <m>fa</m> because the rectangle formed by <m>bf</m> and <m>fa</m> is less than the square of <m>bd</m> by an amount equal to the square of <m>df</m>, as shown in Euclid, II. 1. Besides it is to be observed that the point <m>f</m>, which is the middle point of the
+            <!-- page 284 (PDF 318) -->
+            tangent <m>eb</m>, falls in general above <m>a</m> and only once at <m>a</m>; in which cases it is self-evident that the third proportional to the half of the tangent and to the sublimity <m>bi</m> lies wholly above <m>a</m>. But the Author has taken a case where it is not evident that the third proportional is always greater than <m>fa</m>, so that when laid off above the point <m>f</m> it extends beyond the parallel <m>ag</m>.
+        </p>
+        <!-- The National Edition mark [304] is printed centred above the two tables; it closes this paragraph. -->
+        <p>
+            Now let us proceed. It will be worth while, by the use of this table, to compute another giving the altitudes of these semi-parabolas described by projectiles having the same initial speed. The construction is as follows: [304]
+        </p>
+        <!-- The two tables are printed side by side on page 284 and continued side by side, with their headings repeated, on page 285. -->
+        <!-- Each page's part is a table of its own here. The degree sign is printed only in the first row of each column of angles. -->
+        <!-- Original: table, unnumbered (page 284, left) -->
+        <table xml:id="ch4-table-amplitudes-1">
+            <title>Amplitudes of semi-parabolas described with the same initial speed</title>
+            <tabular halign="right">
+                <row header="yes" bottom="minor">
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                    <cell halign="left">Angle of Elevation</cell>
+                </row>
+                <row><cell><m>45^\circ</m></cell><cell>10000</cell><cell/></row>
+                <row><cell>46</cell><cell>9994</cell><cell><m>44^\circ</m></cell></row>
+                <row><cell>47</cell><cell>9976</cell><cell>43</cell></row>
+                <row><cell>48</cell><cell>9945</cell><cell>42</cell></row>
+                <row><cell>49</cell><cell>9902</cell><cell>41</cell></row>
+                <row><cell>50</cell><cell>9848</cell><cell>40</cell></row>
+                <row><cell>51</cell><cell>9782</cell><cell>39</cell></row>
+                <row><cell>52</cell><cell>9704</cell><cell>38</cell></row>
+                <row><cell>53</cell><cell>9612</cell><cell>37</cell></row>
+                <row><cell>54</cell><cell>9511</cell><cell>36</cell></row>
+                <row><cell>55</cell><cell>9396</cell><cell>35</cell></row>
+                <row><cell>56</cell><cell>9272</cell><cell>34</cell></row>
+                <row><cell>57</cell><cell>9136</cell><cell>33</cell></row>
+                <row><cell>58</cell><cell>8989</cell><cell>32</cell></row>
+                <row><cell>59</cell><cell>8829</cell><cell>31</cell></row>
+                <row><cell>60</cell><cell>8659</cell><cell>30</cell></row>
+                <row><cell>61</cell><cell>8481</cell><cell>29</cell></row>
+                <row><cell>62</cell><cell>8290</cell><cell>28</cell></row>
+                <row><cell>63</cell><cell>8090</cell><cell>27</cell></row>
+                <row><cell>64</cell><cell>7880</cell><cell>26</cell></row>
+                <row><cell>65</cell><cell>7660</cell><cell>25</cell></row>
+                <row><cell>66</cell><cell>7431</cell><cell>24</cell></row>
+                <row><cell>67</cell><cell>7191</cell><cell>23</cell></row>
+                <row><cell>68</cell><cell>6944</cell><cell>22</cell></row>
+                <row><cell>69</cell><cell>6692</cell><cell>21</cell></row>
+            </tabular>
+        </table>
+        <!-- Original: table, unnumbered (page 284, right) -->
+        <table xml:id="ch4-table-altitudes-1">
+            <title>Altitudes of semi-parabolas described with the same initial speed</title>
+            <tabular halign="right">
+                <row header="yes" bottom="minor">
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                </row>
+                <row><cell><m>1^\circ</m></cell><cell>3</cell><cell><m>46^\circ</m></cell><cell>5173</cell></row>
+                <row><cell>2</cell><cell>13</cell><cell>47</cell><cell>5346</cell></row>
+                <row><cell>3</cell><cell>28</cell><cell>48</cell><cell>5523</cell></row>
+                <row><cell>4</cell><cell>50</cell><cell>49</cell><cell>5698</cell></row>
+                <row><cell>5</cell><cell>76</cell><cell>50</cell><cell>5868</cell></row>
+                <row><cell>6</cell><cell>108</cell><cell>51</cell><cell>6038</cell></row>
+                <row><cell>7</cell><cell>150</cell><cell>52</cell><cell>6207</cell></row>
+                <row><cell>8</cell><cell>194</cell><cell>53</cell><cell>6379</cell></row>
+                <row><cell>9</cell><cell>245</cell><cell>54</cell><cell>6546</cell></row>
+                <row><cell>10</cell><cell>302</cell><cell>55</cell><cell>6710</cell></row>
+                <row><cell>11</cell><cell>365</cell><cell>56</cell><cell>6873</cell></row>
+                <row><cell>12</cell><cell>432</cell><cell>57</cell><cell>7033</cell></row>
+                <row><cell>13</cell><cell>506</cell><cell>58</cell><cell>7190</cell></row>
+                <row><cell>14</cell><cell>585</cell><cell>59</cell><cell>7348</cell></row>
+                <row><cell>15</cell><cell>670</cell><cell>60</cell><cell>7502</cell></row>
+                <row><cell>16</cell><cell>760</cell><cell>61</cell><cell>7649</cell></row>
+                <row><cell>17</cell><cell>855</cell><cell>62</cell><cell>7796</cell></row>
+                <row><cell>18</cell><cell>955</cell><cell>63</cell><cell>7939</cell></row>
+                <row><cell>19</cell><cell>1060</cell><cell>64</cell><cell>8078</cell></row>
+                <row><cell>20</cell><cell>1170</cell><cell>65</cell><cell>8214</cell></row>
+                <row><cell>21</cell><cell>1285</cell><cell>66</cell><cell>8346</cell></row>
+                <row><cell>22</cell><cell>1402</cell><cell>67</cell><cell>8474</cell></row>
+                <row><cell>23</cell><cell>1527</cell><cell>68</cell><cell>8597</cell></row>
+                <row><cell>24</cell><cell>1685</cell><cell>69</cell><cell>8715</cell></row>
+                <row><cell>25</cell><cell>1786</cell><cell>70</cell><cell>8830</cell></row>
+            </tabular>
+        </table>
+        <!-- page 285 (PDF 319) -->
+        <!-- Original: table, unnumbered (page 285, left; continuation, heading repeated) -->
+        <table xml:id="ch4-table-amplitudes-2">
+            <title>Amplitudes of semi-parabolas described with the same initial speed</title>
+            <tabular halign="right">
+                <row header="yes" bottom="minor">
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                    <cell halign="left">Angle of Elevation</cell>
+                </row>
+                <row><cell><m>70^\circ</m></cell><cell>6428</cell><cell><m>20^\circ</m></cell></row>
+                <row><cell>71</cell><cell>6157</cell><cell>19</cell></row>
+                <row><cell>72</cell><cell>5878</cell><cell>18</cell></row>
+                <row><cell>73</cell><cell>5592</cell><cell>17</cell></row>
+                <row><cell>74</cell><cell>5300</cell><cell>16</cell></row>
+                <row><cell>75</cell><cell>5000</cell><cell>15</cell></row>
+                <row><cell>76</cell><cell>4694</cell><cell>14</cell></row>
+                <row><cell>77</cell><cell>4383</cell><cell>13</cell></row>
+                <row><cell>78</cell><cell>4067</cell><cell>12</cell></row>
+                <row><cell>79</cell><cell>3746</cell><cell>11</cell></row>
+                <row><cell>80</cell><cell>3420</cell><cell>10</cell></row>
+                <row><cell>81</cell><cell>3090</cell><cell>9</cell></row>
+                <row><cell>82</cell><cell>2756</cell><cell>8</cell></row>
+                <row><cell>83</cell><cell>2419</cell><cell>7</cell></row>
+                <row><cell>84</cell><cell>2079</cell><cell>6</cell></row>
+                <row><cell>85</cell><cell>1736</cell><cell>5</cell></row>
+                <row><cell>86</cell><cell>1391</cell><cell>4</cell></row>
+                <row><cell>87</cell><cell>1044</cell><cell>3</cell></row>
+                <row><cell>88</cell><cell>698</cell><cell>2</cell></row>
+                <row><cell>89</cell><cell>349</cell><cell>1</cell></row>
+            </tabular>
+        </table>
+        <!-- Original: table, unnumbered (page 285, right; continuation, heading repeated) -->
+        <table xml:id="ch4-table-altitudes-2">
+            <title>Altitudes of semi-parabolas described with the same initial speed</title>
+            <tabular halign="right">
+                <row header="yes" bottom="minor">
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell/>
+                </row>
+                <row><cell><m>26^\circ</m></cell><cell>1922</cell><cell><m>71^\circ</m></cell><cell>8940</cell></row>
+                <row><cell>27</cell><cell>2061</cell><cell>72</cell><cell>9045</cell></row>
+                <row><cell>28</cell><cell>2204</cell><cell>73</cell><cell>9144</cell></row>
+                <row><cell>29</cell><cell>2351</cell><cell>74</cell><cell>9240</cell></row>
+                <row><cell>30</cell><cell>2499</cell><cell>75</cell><cell>9330</cell></row>
+                <row><cell>31</cell><cell>2653</cell><cell>76</cell><cell>9415</cell></row>
+                <row><cell>32</cell><cell>2810</cell><cell>77</cell><cell>9493</cell></row>
+                <row><cell>33</cell><cell>2967</cell><cell>78</cell><cell>9567</cell></row>
+                <row><cell>34</cell><cell>3128</cell><cell>79</cell><cell>9636</cell></row>
+                <row><cell>35</cell><cell>3289</cell><cell>80</cell><cell>9698</cell></row>
+                <row><cell>36</cell><cell>3456</cell><cell>81</cell><cell>9755</cell></row>
+                <row><cell>37</cell><cell>3621</cell><cell>82</cell><cell>9806</cell></row>
+                <row><cell>38</cell><cell>3793</cell><cell>83</cell><cell>9851</cell></row>
+                <row><cell>39</cell><cell>3962</cell><cell>84</cell><cell>9890</cell></row>
+                <row><cell>40</cell><cell>4132</cell><cell>85</cell><cell>9924</cell></row>
+                <row><cell>41</cell><cell>4302</cell><cell>86</cell><cell>9951</cell></row>
+                <row><cell>42</cell><cell>4477</cell><cell>87</cell><cell>9972</cell></row>
+                <row><cell>43</cell><cell>4654</cell><cell>88</cell><cell>9987</cell></row>
+                <row><cell>44</cell><cell>4827</cell><cell>89</cell><cell>9998</cell></row>
+                <row><cell>45</cell><cell>5000</cell><cell>90</cell><cell>10000</cell></row>
+            </tabular>
+        </table>
+        <!-- The National Edition mark [305] is printed above the heading; it opens the problem's statement. -->
+        <!-- Original: Problem. Proposition XIII -->
+        <problem xml:id="ch4-prop-XIII">
+            <title>Proposition XIII</title>
+            <statement>
+                <p>
+                    [305] From the amplitudes of semi-parabolas given in the preceding table to find the altitudes of each of the parabolas described with the same initial speed.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let <m>bc</m> denote the given amplitude; and let <m>ob</m>, the sum of the altitude and sublimity, be the measure of the initial speed which is understood to remain constant. Next we must find and determine the altitude, which we shall accomplish by so dividing <m>ob</m> that the rectangle contained by its parts shall be equal to the square of half the amplitude, <m>bc</m>. Let <m>f</m> denote this point of division and <m>d</m> and <m>i</m> be the middle points of <m>ob</m> and <m>bc</m> respectively. The square of <m>ib</m> is equal to the rectangle <m>bf.fo</m>; but the square of <m>do</m> is equal to the sum of the rectangle <m>bf.fo</m> and the
+            <!-- page 286 (PDF 320) -->
+            square of <m>fd</m>. If, therefore, from the square of <m>do</m> we subtract the square of <m>bi</m> which is equal to the rectangle <m>bf.fo</m>, there will remain the square of <m>fd</m>. The altitude in question, <m>bf</m>, is now obtained by adding to this length, <m>fd</m>, the line <m>bd</m>. The process is then as follows: From the square of half of <m>bo</m> which is known, subtract the square of <m>bi</m> which is also known; take the square root of the remainder and add to it the known length <m>db</m>; then you have the required altitude, <m>bf</m>.
+        </p>
+        <!-- Original: run-in head "Example." in italic -->
+        <example xml:id="ch4-example-altitude">
+            <p>
+                To find the altitude of a semi-parabola described with an angle of elevation of <m>55^\circ</m>. From the preceding table the amplitude is seen to be 9396, of which the half is 4698, and the square 22071204. When this is subtracted from the square of the half of <m>bo</m>, which is always 25,000,000, the remainder is 2928796, of which the square root [306] is approximately 1710. Adding this to the half of <m>bo</m>, namely 5000, we have 6710 for the altitude of <m>bf</m>.
+            </p>
+        </example>
+        <!-- Original: Fig. 125 (PDF 320) -->
+        <figure xml:id="ch4-fig-125">
+            <caption/>
+            <image source="ch4-figure-125" width="22%">
+                <description><p>A vertical line at the right, marked from the top <m>o</m>, <m>f</m>, <m>d</m>, <m>b</m>, and a horizontal line from <m>b</m> left through <m>i</m> to <m>c</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            It will be worth while to add a third table giving the altitudes and sublimities for parabolas in which the amplitude is a constant.
+        </p>
+        <p>
+            Sagr. I shall be very glad to see this; for from it I shall learn the difference of speed and force [<foreign xml:lang="it">degl' impeti e delle forze</foreign>] required to fire projectiles over the same range with what we call mortar shots. This difference will, I believe, vary greatly with the elevation so that if, for example, one wished to employ an elevation of <m>3^\circ</m> or <m>4^\circ</m>, or <m>87^\circ</m> or <m>88^\circ</m> and yet give the ball the same range which it had with an elevation of <m>45^\circ</m> (where we have shown the initial speed to be a minimum) the excess of force required will, I think, be very great.
+        </p>
+        <p>
+            Salv. You are quite right, sir; and you will find that in order to perform this operation completely, at all angles of elevation, you will have to make great strides toward an infinite speed. We pass now to the consideration of the table.
+        </p>
+        <!-- page 287 (PDF 321) -->
+        <!-- The National Edition mark [307] is printed centred above the table's title; it stands in a paragraph of its own. -->
+        <p>
+            [307]
+        </p>
+        <!-- Original: table, unnumbered; it continues on page 288 (PDF 322), where the column headings are repeated. -->
+        <table xml:id="ch4-table-constant-amplitude">
+            <title>Table giving the altitudes and sublimities of parabolas of constant amplitude, namely 10000, computed for each degree of elevation</title>
+            <tabular halign="right">
+                <row header="yes" bottom="minor">
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell>Altitude</cell>
+                    <cell>Sublimity</cell>
+                    <cell halign="left">Angle of Elevation</cell>
+                    <cell>Altitude</cell>
+                    <cell>Sublimity</cell>
+                </row>
+                <row><cell><m>1^\circ</m></cell><cell>87</cell><cell>286533</cell><cell><m>46^\circ</m></cell><cell>5177</cell><cell>4828</cell></row>
+                <row><cell>2</cell><cell>175</cell><cell>142450</cell><cell>47</cell><cell>5363</cell><cell>4662</cell></row>
+                <row><cell>3</cell><cell>262</cell><cell>95802</cell><cell>48</cell><cell>5553</cell><cell>4502</cell></row>
+                <row><cell>4</cell><cell>349</cell><cell>71531</cell><cell>49</cell><cell>5752</cell><cell>4345</cell></row>
+                <row><cell>5</cell><cell>437</cell><cell>57142</cell><cell>50</cell><cell>5959</cell><cell>4196</cell></row>
+                <row><cell>6</cell><cell>525</cell><cell>47573</cell><cell>51</cell><cell>6174</cell><cell>4048</cell></row>
+                <row><cell>7</cell><cell>614</cell><cell>40716</cell><cell>52</cell><cell>6399</cell><cell>3906</cell></row>
+                <row><cell>8</cell><cell>702</cell><cell>35587</cell><cell>53</cell><cell>6635</cell><cell>3765</cell></row>
+                <row><cell>9</cell><cell>792</cell><cell>31565</cell><cell>54</cell><cell>6882</cell><cell>3632</cell></row>
+                <row><cell>10</cell><cell>881</cell><cell>28367</cell><cell>55</cell><cell>7141</cell><cell>3500</cell></row>
+                <row><cell>11</cell><cell>972</cell><cell>25720</cell><cell>56</cell><cell>7413</cell><cell>3372</cell></row>
+                <row><cell>12</cell><cell>1063</cell><cell>23518</cell><cell>57</cell><cell>7699</cell><cell>3247</cell></row>
+                <row><cell>13</cell><cell>1154</cell><cell>21701</cell><cell>58</cell><cell>8002</cell><cell>3123</cell></row>
+                <row><cell>14</cell><cell>1246</cell><cell>20056</cell><cell>59</cell><cell>8332</cell><cell>3004</cell></row>
+                <!-- As printed: the altitude for 60° is 8600; the tangent of 60° gives 8660 (the sublimity 2887 = 25,000,000 / 8660). -->
+                <row><cell>15</cell><cell>1339</cell><cell>18663</cell><cell>60</cell><cell>8600</cell><cell>2887</cell></row>
+                <row><cell>16</cell><cell>1434</cell><cell>17405</cell><cell>61</cell><cell>9020</cell><cell>2771</cell></row>
+                <row><cell>17</cell><cell>1529</cell><cell>16355</cell><cell>62</cell><cell>9403</cell><cell>2658</cell></row>
+                <row><cell>18</cell><cell>1624</cell><cell>15389</cell><cell>63</cell><cell>9813</cell><cell>2547</cell></row>
+                <row><cell>19</cell><cell>1722</cell><cell>14522</cell><cell>64</cell><cell>10251</cell><cell>2438</cell></row>
+                <row><cell>20</cell><cell>1820</cell><cell>13736</cell><cell>65</cell><cell>10722</cell><cell>2331</cell></row>
+                <row><cell>21</cell><cell>1919</cell><cell>13024</cell><cell>66</cell><cell>11230</cell><cell>2226</cell></row>
+                <row><cell>22</cell><cell>2020</cell><cell>12376</cell><cell>67</cell><cell>11779</cell><cell>2122</cell></row>
+                <row><cell>23</cell><cell>2123</cell><cell>11778</cell><cell>68</cell><cell>12375</cell><cell>2020</cell></row>
+                <row><cell>24</cell><cell>2226</cell><cell>11230</cell><cell>69</cell><cell>13025</cell><cell>1919</cell></row>
+                <!-- As printed: the altitude for 70° is 13237; the tangent of 70° gives 13737 (the sublimity 1819 = 25,000,000 / 13737). -->
+                <row><cell>25</cell><cell>2332</cell><cell>10722</cell><cell>70</cell><cell>13237</cell><cell>1819</cell></row>
+                <row><cell>26</cell><cell>2439</cell><cell>10253</cell><cell>71</cell><cell>14521</cell><cell>1721</cell></row>
+                <row><cell>27</cell><cell>2547</cell><cell>9814</cell><cell>72</cell><cell>15388</cell><cell>1624</cell></row>
+                <row><cell>28</cell><cell>2658</cell><cell>9404</cell><cell>73</cell><cell>16354</cell><cell>1528</cell></row>
+                <row><cell>29</cell><cell>2772</cell><cell>9020</cell><cell>74</cell><cell>17437</cell><cell>1433</cell></row>
+                <row><cell>30</cell><cell>2887</cell><cell>8659</cell><cell>75</cell><cell>18660</cell><cell>1339</cell></row>
+                <row><cell>31</cell><cell>3008</cell><cell>8336</cell><cell>76</cell><cell>20054</cell><cell>1246</cell></row>
+                <row><cell>32</cell><cell>3124</cell><cell>8001</cell><cell>77</cell><cell>21657</cell><cell>1154</cell></row>
+                <row><cell>33</cell><cell>3247</cell><cell>7699</cell><cell>78</cell><cell>23523</cell><cell>1062</cell></row>
+                <row><cell>34</cell><cell>3373</cell><cell>7413</cell><cell>79</cell><cell>25723</cell><cell>972</cell></row>
+                <row><cell>35</cell><cell>3501</cell><cell>7141</cell><cell>80</cell><cell>28356</cell><cell>881</cell></row>
+                <row><cell>36</cell><cell>3633</cell><cell>6882</cell><cell>81</cell><cell>31569</cell><cell>792</cell></row>
+                <row><cell>37</cell><cell>3768</cell><cell>6635</cell><cell>82</cell><cell>35577</cell><cell>702</cell></row>
+                <row><cell>38</cell><cell>3906</cell><cell>6395</cell><cell>83</cell><cell>40222</cell><cell>613</cell></row>
+                <!-- page 288 (PDF 322): the column headings are repeated here; the first row again has degree signs. -->
+                <row><cell><m>39^\circ</m></cell><cell>4049</cell><cell>6174</cell><cell><m>84^\circ</m></cell><cell>47572</cell><cell>525</cell></row>
+                <row><cell>40</cell><cell>4196</cell><cell>5959</cell><cell>85</cell><cell>57150</cell><cell>437</cell></row>
+                <row><cell>41</cell><cell>4346</cell><cell>5752</cell><cell>86</cell><cell>71503</cell><cell>349</cell></row>
+                <row><cell>42</cell><cell>4502</cell><cell>5553</cell><cell>87</cell><cell>95405</cell><cell>262</cell></row>
+                <row><cell>43</cell><cell>4662</cell><cell>5362</cell><cell>88</cell><cell>143181</cell><cell>174</cell></row>
+                <row><cell>44</cell><cell>4828</cell><cell>5177</cell><cell>89</cell><cell>286499</cell><cell>87</cell></row>
+                <row><cell>45</cell><cell>5000</cell><cell>5000</cell><cell>90</cell><cell><foreign xml:lang="it">infinita</foreign></cell><cell/></row>
+            </tabular>
+        </table>
+        <!-- The National Edition mark [308] is printed above the heading; it opens the problem's statement. -->
+        <!-- Original: Proposition XIV (no class word printed; the statement is a problem, "The problem is easily solved") -->
+        <problem xml:id="ch4-prop-XIV">
+            <title>Proposition XIV</title>
+            <statement>
+                <p>
+                    [308] To find for each degree of elevation the altitudes and sublimities of parabolas of constant amplitude.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            The problem is easily solved. For if we assume a constant amplitude of 10000, then half the tangent at any angle of elevation will be the altitude. Thus, to illustrate, a parabola having an angle of elevation of <m>30^\circ</m> and an amplitude of 10000, will have an altitude of 2887, which is approximately one-half the tangent. And now the altitude having been found, the sublimity is derived as follows. Since it has been proved that half the amplitude of a semi-parabola is the mean proportional between the altitude and sublimity, and since the altitude has already been found, and since the semi-amplitude is a constant, namely 5000, it follows that if we divide the square of the semi-amplitude by the altitude we shall obtain the sublimity sought. Thus in our example the altitude was found to be 2887: the square of 5000 is 25,000,000, which divided by 2887 gives the approximate value of the sublimity, namely 8659.
+        </p>
+        <p>
+            Salv. Here we see, first of all, how very true is the statement made above, that, for different angles of elevation, the greater the deviation from the mean, whether above or below, the greater the initial speed [<foreign xml:lang="it">impeto e violenza</foreign>] required to carry the projectile over the same range. For since the speed is the resultant of two motions, namely, one horizontal and uniform, the other vertical and naturally accelerated; and since the sum of the altitude and sublimity represents this speed, it is seen from the preceding table that this sum is a
+            <!-- page 289 (PDF 323) -->
+            minimum for an elevation of <m>45^\circ</m> where the altitude and sublimity are equal, namely, each 5000; and their sum 10000. But if we choose a greater elevation, say <m>50^\circ</m>, we shall find the altitude 5959, and the sublimity 4196, giving a sum of 10155; in like manner we shall find that this is precisely the value of the speed at <m>40^\circ</m> elevation, both angles deviating equally from the mean.
+        </p>
+        <p>
+            Secondly it is to be noted that, while equal speeds are required for each of two elevations that are equidistant from the mean, there is this curious alternation, namely, that the altitude and sublimity at the greater elevation correspond inversely to the sublimity and altitude at the lower elevation. Thus in the [309] preceding example an elevation of <m>50^\circ</m> gives an altitude of 5959 and a sublimity of 4196; while an elevation of <m>40^\circ</m> corresponds to an altitude of 4196 and a sublimity of 5959. And this holds true in general; but it is to be remembered that, in order to escape tedious calculations, no account has been taken of fractions which are of little moment in comparison with such large numbers.
+        </p>
+        <p>
+            Sagr. I note also in regard to the two components of the initial speed [<foreign xml:lang="it">impeto</foreign>] that the higher the shot the less is the horizontal and the greater the vertical component; on the other hand, at lower elevations where the shot reaches only a small height the horizontal component of the initial speed must be great. In the case of a projectile fired at an elevation of <m>90^\circ</m>, I quite understand that all the force [<foreign xml:lang="it">forza</foreign>] in the world would not be sufficient to make it deviate a single finger's breadth from the perpendicular and that it would necessarily fall back into its initial position; but in the case of zero elevation, when the shot is fired horizontally, I am not so certain that some force, less than infinite, would not carry the projectile some distance; thus not even a cannon can fire a shot in a perfectly horizontal direction, or as we say, point blank, that is, with no elevation at all. Here I admit there is some room for doubt. The fact I do not deny outright, because of another phenomenon apparently no less remarkable, but yet one for which I have conclusive evidence. This phenomenon is the impossibility of stretching a
+            <!-- page 290 (PDF 324) -->
+            rope in such a way that it shall be at once straight and parallel to the horizon; the fact is that the cord always sags and bends and that no force is sufficient to stretch it perfectly straight.
+        </p>
+        <p>
+            Salv. In this case of the rope then, Sagredo, you cease to wonder at the phenomenon because you have its demonstration; but if we consider it with more care we may possibly discover some correspondence between the case of the gun and that of the string. The curvature of the path of the shot fired horizontally appears to result from two forces, one (that of the weapon) drives it horizontally and the other (its own weight) draws it vertically downward. So in stretching the rope you have the force which pulls it horizontally and its own weight which acts downwards. The circumstances in these two cases are, therefore, very similar. If then you attribute to the weight of the rope a power and [310] energy [<foreign xml:lang="it">possanza ed energia</foreign>] sufficient to oppose and overcome any stretching force, no matter how great, why deny this power to the bullet?
+        </p>
+        <p>
+            Besides I must tell you something which will both surprise and please you, namely, that a cord stretched more or less tightly assumes a curve which closely approximates the parabola. This similarity is clearly seen if you draw a parabolic curve on a vertical plane and then invert it so that the apex will lie at the bottom and the base remain horizontal; for, on hanging a chain below the base, one end attached to each extremity of the base, you will observe that, on slackening the chain more or less, it bends and fits itself to the parabola; and the coincidence is more exact in proportion as the parabola is drawn with less curvature or, so to speak, more stretched; so that using parabolas described with elevations less than <m>45^\circ</m> the chain fits its parabola almost perfectly.
+        </p>
+        <p>
+            Sagr. Then with a fine chain one would be able to quickly draw many parabolic lines upon a plane surface.
+        </p>
+        <p>
+            Salv. Certainly and with no small advantage as I shall show you later.
+        </p>
+        <p>
+            Simp. But before going further, I am anxious to be convinced at least of that proposition of which you say that there is a
+            <!-- page 291 (PDF 325) -->
+            rigid demonstration; I refer to the statement that it is impossible by any force whatever to stretch a cord so that it will lie perfectly straight and horizontal.
+        </p>
+        <p>
+            Sagr. I will see if I can recall the demonstration; but in order to understand it, Simplicio, it will be necessary for you to take for granted concerning machines what is evident not alone from experiment but also from theoretical considerations, namely, that the velocity of a moving body [<foreign xml:lang="it">velocità del movente</foreign>], even when its force [<foreign xml:lang="it">forza</foreign>] is small, can overcome a very great resistance exerted by a slowly moving body, whenever the velocity of the moving body bears to that of the resisting body a greater ratio than the resistance [<foreign xml:lang="it">resistenza</foreign>] of the resisting body to the force [<foreign xml:lang="it">forza</foreign>] of the moving body.
+        </p>
+        <p>
+            Simp. This I know very well for it has been demonstrated by Aristotle in his <pubtitle>Questions in Mechanics</pubtitle>; it is also clearly seen in the lever and the steelyard where a counterpoise weighing not more than 4 pounds will lift a weight of 400 provided that the distance of the counterpoise from the axis about which the steelyard rotates be more than one hundred times as great as the distance between this axis and the point of support for [311] the large weight. This is true because the counterpoise in its descent traverses a space more than one hundred times as great as that moved over by the large weight in the same time; in other words the small counterpoise moves with a velocity which is more than one hundred times as great as that of the large weight.
+        </p>
+        <p>
+            Sagr. You are quite right; you do not hesitate to admit that however small the force [<foreign xml:lang="it">forza</foreign>] of the moving body it will overcome any resistance, however great, provided it gains more in velocity than it loses in force and weight [<foreign xml:lang="it">vigore e gravità</foreign>]. Now let us return to the case of the cord. In the accompanying figure <m>ab</m> represents a line passing through two fixed points <m>a</m> and <m>b</m>; at the extremities of this line hang, as you see, two large weights <m>c</m> and <m>d</m>, which stretch it with great force and keep it truly straight, seeing that it is merely a line without weight. Now I wish to remark that if from the middle point of this line,
+            <!-- page 292 (PDF 326) -->
+            which we may call <m>e</m>, you suspend any small weight, say <m>h</m>, the line <m>ab</m> will yield toward the point <m>f</m> and on account of its elongation will compel the two heavy weights <m>c</m> and <m>d</m> to rise. This I shall demonstrate as follows: with the points <m>a</m> and <m>b</m> as centers describe the two quadrants, <m>eig</m> and <m>elm</m>; now since the two semi-diameters <m>ai</m> and <m>bl</m> are equal to <m>ae</m> and <m>eb</m>, the remainders <m>fi</m> and <m>fl</m> are the excesses of the lines <m>af</m> and <m>fb</m> over <m>ae</m> and <m>eb</m>; they therefore determine the rise of the weights <m>c</m> and <m>d</m>, assuming of course that the weight <m>h</m> has taken the position <m>f</m>. But the weight <m>h</m> [312] will take the position <m>f</m>, whenever the line <m>ef</m> which represents the descent of <m>h</m> bears to the line <m>fi</m><mdash/>that is, to the rise of the weights <m>c</m> and <m>d</m><mdash/>a ratio which is greater than the ratio of the weight of the two large bodies to that of the body <m>h</m>. Even when the weights of <m>c</m> and <m>d</m> are very great and that of <m>h</m> very small this will happen; for the excess of the weights <m>c</m> and <m>d</m> over the weight of <m>h</m> can never be so great but that the excess of the tangent <m>ef</m> over the segment <m>fi</m> may be proportionally greater. This may
+            <!-- page 293 (PDF 327) -->
+            be proved as follows: Draw a circle of diameter <m>gai</m>; draw the line <m>bo</m> such that the ratio of its length to another length <m>c</m>, <m>c \gt d</m>, is the same as the ratio of the weights <m>c</m> and <m>d</m> to the weight <m>h</m>. Since <m>c \gt d</m>, the ratio of <m>bo</m> to <m>d</m> is greater than that of <m>bo</m> to <m>c</m>. Take <m>be</m> a third proportional to <m>ob</m> and <m>d</m>; prolong the diameter <m>gi</m> to a point <m>f</m> such that <m>gi:if = oe:eb</m>; and from the point <m>f</m> draw the tangent <m>fn</m>; then since we already have <m>oe:eb = gi:if</m>, we shall obtain, by compounding ratios, <m>ob:eb = gf:if</m>. But <m>d</m> is a mean proportional between <m>ob</m> and <m>be</m>; while <m>nf</m> is a mean proportional between <m>gf</m> and <m>fi</m>. Hence <m>nf</m> bears to <m>fi</m> the same ratio as that of <m>cb</m><!-- As printed: "cb"; the argument (nf is to fi as ob is to d, d being the mean proportional between ob and be) seems to need "ob". --> to <m>d</m>, which is greater than that of the weights <m>c</m> and <m>d</m> to the weight <m>h</m>. Since then the descent, or velocity, of the weight <m>h</m> bears to the rise, or velocity, of the weights <m>c</m> and <m>d</m> a greater ratio than the weight of the bodies <m>c</m> and <m>d</m> bears to the weight of <m>h</m>, it is clear that the weight <m>h</m> will descend and the line <m>ab</m> will cease to be straight and horizontal.
+        </p>
+        <!-- Original: Fig. 126 (PDF 326) -->
+        <figure xml:id="ch4-fig-126">
+            <caption/>
+            <image source="ch4-figure-126" width="69%">
+                <description><p>Above, a horizontal line from <m>a</m> to <m>b</m> with its middle point <m>e</m>. Two cords run from <m>a</m> and <m>b</m> down to a point <m>f</m> a little below <m>e</m>, from which a small ball <m>h</m> hangs; large cylindrical weights <m>c</m> and <m>d</m> hang from <m>a</m> and <m>b</m>. Two quadrants, centred at <m>a</m> and <m>b</m>, run from <m>e</m> down through <m>i</m> to <m>g</m> on the left and through <m>l</m> to <m>m</m> on the right. Below, a circle with centre <m>a</m>, a diameter from <m>g</m> through <m>a</m> to <m>i</m> prolonged to <m>f</m> outside the circle, a horizontal radius from <m>a</m> to <m>n</m>, and a short vertical tangent at <m>n</m> down to <m>f</m>. Inside the circle a horizontal line runs from <m>o</m> to <m>e</m> and <m>b</m>; below it two short lines are marked <m>c</m> and <m>d</m>.</p></description>
+            </image>
+        </figure>
+        <p>
+            And now this which happens in the case of a weightless cord <m>ab</m> when any small weight <m>h</m> is attached at the point <m>e</m>, happens also when the cord is made of ponderable matter but without any attached weight; because in this case the material of which the cord is composed functions as a suspended weight.
+        </p>
+        <p>
+            Simp. I am fully satisfied. So now Salviati can explain, as he promised, the advantage of such a chain and, afterwards, present the speculations of our Academician on the subject of impulsive forces [<foreign xml:lang="it">forza della percossa</foreign>].
+        </p>
+        <p>
+            Salv. Let the preceding discussions suffice for to-day; the hour is already late and the time remaining will not permit us to clear up the subjects proposed; we may therefore postpone our meeting until another and more opportune occasion.
+        </p>
+        <p>
+            Sagr. I concur in your opinion, because after various conversations with intimate friends of our Academician I have concluded that this question of impulsive forces is very obscure, and I think that, up to the present, none of those who have treated [313] this subject have been able to clear up its dark corners which lie almost beyond the reach of human imagination; among the various views which I have heard expressed one, strangely fantastic,
+            <!-- page 294 (PDF 328) -->
+            remains in my memory, namely, that impulsive forces are indeterminate, if not infinite. Let us, therefore, await the convenience of Salviati. Meanwhile tell me what is this which follows the discussion of projectiles.
+        </p>
+        <p>
+            Salv. These are some theorems pertaining to the centers of gravity of solids, discovered by our Academician in his youth, and undertaken by him because he considered the treatment of Federigo Comandino to be somewhat incomplete. The propositions which you have before you would, he thought, meet the deficiencies of Comandino's book. The investigation was undertaken at the instance of the Illustrious Marquis Guid' Ubaldo Dal Monte, a very distinguished mathematician of his day, as is evidenced by his various publications. To this gentleman our Academician gave a copy of this work, hoping to extend the investigation to other solids not treated by Comandino. But a little later there chanced to fall into his hands the book of the great geometrician, Luca Valerio, where he found the subject treated so completely that he left off his own investigations, although the methods which he employed were quite different from those of Valerio.
+        </p>
+        <p>
+            Sagr. Please be good enough to leave this volume with me until our next meeting so that I may be able to read and study these propositions in the order in which they are written.
+        </p>
+        <p>
+            Salv. It is a pleasure to comply with your request and I only hope that the propositions will be of deep interest to you.
+        </p>
+        <!-- The closing line of the Day, printed in small capitals and centred; PreTeXt has no element for it. -->
+        <p>
+            End of Fourth Day.
+        </p>
+    </section>
 </chapter>
